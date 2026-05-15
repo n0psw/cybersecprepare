@@ -1,0 +1,6362 @@
+[
+  {
+    "page": 1,
+    "y": 59.05546569824219,
+    "text": "Вкладка",
+    "yellow": false
+  },
+  {
+    "page": 1,
+    "y": 64.64530944824219,
+    "text": "1",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 59.92554473876953,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 77.65357208251953,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 96.29791259765625,
+    "text": "MID v1",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 114.74560546875,
+    "text": "1. ​ What are the three core principles of information security?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 137.23638916015625,
+    "text": "●​ a) Authentication, Integrity, Confidentiality",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 151.7271728515625,
+    "text": "●​ b) Availability, Integrity, Confidentiality",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 166.21795654296875,
+    "text": "●​ c) Compliance, Protection, Detection",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 180.7086181640625,
+    "text": "●​ d) Accountability, Encryption, Authentication",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 195.199462890625,
+    "text": "2. ​ How does encryption contribute to information security?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 217.690185546875,
+    "text": "●​ a) It transforms data into unreadable format.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 232.180908203125,
+    "text": "●​ b) It limits access to information.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 246.6717529296875,
+    "text": "●​ c) It detects unauthorized access attempts.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 261.16259765625,
+    "text": "●​ d) It removes malware from data.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 275.6531982421875,
+    "text": "3. ​ What does information integrity ensure?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 298.14404296875,
+    "text": "●​ a) Data is accurate and unchanged.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 312.634765625,
+    "text": "●​ b) Unauthozed access is prevented.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 327.12548828125,
+    "text": "●​ c) Data is encrypted for storage.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 341.6163330078125,
+    "text": "●​ d) Information is only available during business hours.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 356.107177734375,
+    "text": "4. ​ Why is availability crucial in information systems?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 378.597900390625,
+    "text": "●​ a) It keeps systems operational when needed.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 393.088623046875,
+    "text": "●​ b) It restricts access to sensitive users only.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 407.579345703125,
+    "text": "●​ c) It ensures only encrypted data is transmitted.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 422.070068359375,
+    "text": "●​ d) It enables automatic system updates.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 436.5609130859375,
+    "text": "5. ​ How does information security differ from cybersecurity?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 459.0516357421875,
+    "text": "●​ a) Cybersecurity is broader and includes management policies.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 473.54248046875,
+    "text": "●​ b) Information security focuses on data, while cybersecurity deals with networks.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 488.033203125,
+    "text": "●​ c) Cybersecurity only applies to government agencies.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 502.52392578125,
+    "text": "●​ d) Information security focuses only on physical security.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 517.0146484375,
+    "text": "6. ​ Which of the following is NOT an access control measure?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 539.5054931640625,
+    "text": "●​ a) Passwords",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 553.9962158203125,
+    "text": "●​ b) Security badges",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 568.487060546875,
+    "text": "●​ c) Fingerprint scanners",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 582.977783203125,
+    "text": "●​ d) Firewalls",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 597.468505859375,
+    "text": "7. ​ What is the primary goal of encryption?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 619.959228515625,
+    "text": "●​ a) Protect data from unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 634.4500732421875,
+    "text": "●​ b) Improve database performance.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 658.6488037109375,
+    "text": "c) Detect data corruption.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 679.4315185546875,
+    "text": "●​ d) Manage network traffic.",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 693.92236328125,
+    "text": "8. ​ What is an information security policy?",
+    "yellow": false
+  },
+  {
+    "page": 2,
+    "y": 716.4130859375,
+    "text": "●​ a) A document outlining security rules.",
+    "yellow": true
+  },
+  {
+    "page": 2,
+    "y": 730.90380859375,
+    "text": "●​ b) Guidelines to ensure system availability.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 61.5616455078125,
+    "text": "●​ c) Procedures for malware detection.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 76.052490234375,
+    "text": "●​ d) A backup strategy for data loss.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 90.543212890625,
+    "text": "9. ​ Which practice enhances security in an organization?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 113.033935546875,
+    "text": "●​ a) Disabling antivirus programs.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 127.524658203125,
+    "text": "●​ b) Storing data on unprotected devices.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 142.015380859375,
+    "text": "●​ c) Applying access control to critical resources.",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 156.5062255859375,
+    "text": "●​ d) Using simple, easy-to-remember passwords.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 170.9970703125,
+    "text": "10. ​ How does network segmentation improve security?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 194.3929443359375,
+    "text": "●​ a) Limits the spread of cyberattacks.",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 216.8837890625,
+    "text": "●​ b) Reduces network traffic.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 239.37451171875,
+    "text": "●​ c) Prevents external access.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 261.865234375,
+    "text": "●​ d) Increases data processing speed.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 283.450927734375,
+    "text": "11. ​ What are the three main categories of cybersecurity?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 306.8468017578125,
+    "text": "●​ a) Prevention, Detection, Response",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 329.337646484375,
+    "text": "●​ b) Backup, Restoration, Risk",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 351.828369140625,
+    "text": "●​ c) Assessment, Application, Defense",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 374.319091796875,
+    "text": "●​ d) Encryption, Authentication, Authorization",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 395.904541015625,
+    "text": "12. ​ What is the goal of risk analysis in cybersecurity?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 419.30078125,
+    "text": "●​ a) To create firewalls",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 441.791259765625,
+    "text": "●​ b) To identify potential security gaps.",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 464.2822265625,
+    "text": "●​ c) To test new software.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 486.77294921875,
+    "text": "●​ d) To install antivirus programs.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 508.3583984375,
+    "text": "13. ​ What is the purpose of an Intrusion Detection System (IDS)?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 531.75439453125,
+    "text": "●​ a) Detect and alert on suspicious activities.",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 554.2451171875,
+    "text": "●​ b) Block unauthorized traffic.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 576.736083984375,
+    "text": "●​ c) Monitor employee emails.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 599.2265625,
+    "text": "●​ d) Perform system backups.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 620.812255859375,
+    "text": "14. ​ What does a firewall do?",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 644.208251953125,
+    "text": "●​ a) Prevents unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 3,
+    "y": 666.698974609375,
+    "text": "●​ b) Encrypts all network data.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 689.18994140625,
+    "text": "●​ c) Detects malware.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 711.6806640625,
+    "text": "●​ d) Blocks email traffic.",
+    "yellow": false
+  },
+  {
+    "page": 3,
+    "y": 733.26611328125,
+    "text": "15. ​ What is corporate espionage?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 62.466796875,
+    "text": "●​ a) Unauthorized data collection by competitors.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 84.95751953125,
+    "text": "●​ b) Illegal monitoring of social media accounts.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 107.448486328125,
+    "text": "●​ c) Encryption of sensitive business emails.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 129.939208984375,
+    "text": "●​ d) Marketing strategies targeting competitors.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 151.524658203125,
+    "text": "16. ​ How can phishing attacks be mitigated?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 174.9208984375,
+    "text": "●​ a) Providing employee training.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 197.411376953125,
+    "text": "●​ b) Using encryption protocols.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 219.90234375,
+    "text": "●​ c) Disabling firewalls.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 242.39306640625,
+    "text": "●​ d) Disabling password policies.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 263.978515625,
+    "text": "17. ​ What is the key difference between a virus and a Trojan horse?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 287.37451171875,
+    "text": "●​ a) Trojans disguise themselves as legitimate software.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 309.865234375,
+    "text": "●​ b) Viruses only affect mobile devices.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 332.356201171875,
+    "text": "●​ c) Trojans spread automatically.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 354.8466796875,
+    "text": "●​ d) Viruses need user permissions to run.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 376.432373046875,
+    "text": "18. ​ Which attack overwhelms a system with traffic?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 399.828369140625,
+    "text": "●​ a) Keylogger attack",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 422.319091796875,
+    "text": "●​ b) DDoS attack.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 444.809814453125,
+    "text": "●​ c) Ransomware attack.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 467.30078125,
+    "text": "●​ d) Phishing attack.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 488.885986328125,
+    "text": "19. ​ What is a botnet?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 512.2822265625,
+    "text": "●​ a) A network of malware-infected devices.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 534.77294921875,
+    "text": "●​ b) A server management system.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 557.263671875,
+    "text": "●​ c) A cybersecurity tool.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 579.75439453125,
+    "text": "●​ d) A method of encryption.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 601.340087890625,
+    "text": "20. ​ What is the primary goal of a DDoS attack?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 624.73583984375,
+    "text": "●​ a) Flood the system with traffic.",
+    "yellow": true
+  },
+  {
+    "page": 4,
+    "y": 647.2265625,
+    "text": "●​ b) Encrypt user data.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 669.717529296875,
+    "text": "●​ c) Steal passwords.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 692.20849609375,
+    "text": "●​ d) Disguise malware.",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 713.79345703125,
+    "text": "21. ​ What is an ICMP flood?",
+    "yellow": false
+  },
+  {
+    "page": 4,
+    "y": 737.189697265625,
+    "text": "●​ a) A DDoS attack that sends echo requests.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 62.466796875,
+    "text": "●​ b) A phishing scam.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 84.957763671875,
+    "text": "●​ c) An attack targeting routers.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 107.4482421875,
+    "text": "●​ d) A malware attack.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 129.03369140625,
+    "text": "22. ​ What makes SYN flood attacks dangerous?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 152.429931640625,
+    "text": "●​ a) They exhaust server resources.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 174.9208984375,
+    "text": "●​ b) They encrypt communication channels.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 197.41162109375,
+    "text": "●​ c) They rely on email phishing.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 219.902099609375,
+    "text": "●​ d) They disable antivirus programs.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 241.48779296875,
+    "text": "23. ​ What method helps mitigate SYN flood attacks?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 264.8837890625,
+    "text": "●​ a) MAC filtering",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 287.37451171875,
+    "text": "●​ b) SYN cookies.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 309.865234375,
+    "text": "●​ c) IP spoofing",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 332.35595703125,
+    "text": "●​ d) DDoS reflection",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 353.94140625,
+    "text": "24. ​ What does HTTP flood target in an attack?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 377.337646484375,
+    "text": "●​ a) Operating system vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 399.82861328125,
+    "text": "●​ b) Web applications.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 422.31884765625,
+    "text": "●​ c) Network routers.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 444.809814453125,
+    "text": "●​ d) Database servers.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 466.3955078125,
+    "text": "25. ​ What is a R.U.D.Y. attack?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 489.79150390625,
+    "text": "●​ a) A phishing scheme.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 512.281982421875,
+    "text": "●​ b) A slow-rate DDoS attack.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 534.77294921875,
+    "text": "●​ c) A ransomware virus.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 557.263671875,
+    "text": "●​ d) A SQL injection attack.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 578.84912109375,
+    "text": "26. ​ What does the term “Pingback DDoS” refer to?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 602.245361328125,
+    "text": "●​ a) DNS manipulation",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 624.73583984375,
+    "text": "●​ b) Reflection-based attacks using Wordpress.",
+    "yellow": true
+  },
+  {
+    "page": 5,
+    "y": 647.2265625,
+    "text": "●​ c) IP address spoofing",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 669.717529296875,
+    "text": "●​ d) SQL injection",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 691.30322265625,
+    "text": "27. ​ What is a DNS flood attack?",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 714.69873046875,
+    "text": "●​ a) An attack on encrypted traffic.",
+    "yellow": false
+  },
+  {
+    "page": 5,
+    "y": 737.189453125,
+    "text": "●​ b) A flood of DNS requests.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 62.466796875,
+    "text": "●​ c) An injection of DNS records.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 84.9580078125,
+    "text": "●​ d) An unauthorized data access.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 106.54296875,
+    "text": "28. ​ What is the main advantage of WPA3 over WPA2?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 129.93896484375,
+    "text": "●​ a) Faster network speed",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 152.4296875,
+    "text": "●​ b) Improved encryption and security.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 174.9208984375,
+    "text": "●​ c) Reduced network interference",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 197.41162109375,
+    "text": "●​ d) Easier password recovery",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 218.9970703125,
+    "text": "29. ​ What is the most secure Wi-Fi protocol available today?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 242.39306640625,
+    "text": "●​ a) WPA2",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 264.8837890625,
+    "text": "●​ b) WPA3.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 287.37451171875,
+    "text": "●​ c) WEP",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 309.865234375,
+    "text": "●​ d) TKIP",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 331.45068359375,
+    "text": "30. ​ What does MAC filtering do?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 354.8466796875,
+    "text": "●​ a) Encrypts network packets.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 377.337890625,
+    "text": "●​ b) Restricts access based on device MAC addresses.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 399.82861328125,
+    "text": "●​ c) Detects phishing attacks.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 422.31884765625,
+    "text": "●​ d) Monitors CPU usage.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 443.904296875,
+    "text": "31. ​ What is the role of a Data Loss Prevention (DLP) system?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 467.30078125,
+    "text": "●​ a) Monitor system performance.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 489.79150390625,
+    "text": "●​ b) Encrypt SQL queries.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 512.2822265625,
+    "text": "●​ c) Prevent unauthorized data loss.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 534.77294921875,
+    "text": "●​ d) Detect malware in backups.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 556.3583984375,
+    "text": "32. ​ What is the main risk of poor access control?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 579.75439453125,
+    "text": "●​ a) Unauthorized data access.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 602.2451171875,
+    "text": "●​ b) High hardware costs.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 624.73583984375,
+    "text": "●​ c) Reduced system speed.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 647.2265625,
+    "text": "●​ d) Data replication issues.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 668.8125,
+    "text": "33. ​ What is the primary goal of encryption?",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 692.20849609375,
+    "text": "●​ a) Protect data from unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 6,
+    "y": 714.69873046875,
+    "text": "●​ b) Improve database performance.",
+    "yellow": false
+  },
+  {
+    "page": 6,
+    "y": 737.189453125,
+    "text": "●​ c) Detect data corruption.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 62.466796875,
+    "text": "●​ d) Manage network traffic.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 84.052734375,
+    "text": "34. ​ How can organizations detect unauthorized access attempts?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 107.4482421875,
+    "text": "●​ a) Using traffic logs.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 129.93896484375,
+    "text": "●​ b) Increasing encryption levels.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 152.4296875,
+    "text": "●​ c) Disabling VPN access.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 174.9208984375,
+    "text": "●​ d) Monitoring network speed.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 198.21435546875,
+    "text": "35. What is the purpose of a vulnerability scanner?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 219.90234375,
+    "text": "●​ a) Identify potential security weaknesses.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 242.39306640625,
+    "text": "●​ b) Encrypt all user data.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 264.8837890625,
+    "text": "●​ c) Disable unauthorized devices.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 287.37451171875,
+    "text": "●​ d) Monitor network speed.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 310.66796875,
+    "text": "36.What is the primary objective of incident response?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 332.35595703125,
+    "text": "●​ a) Restore systems and mitigate damage.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 354.8466796875,
+    "text": "●​ b) Encrypt backup data.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 377.337890625,
+    "text": "●​ c) Increase network speed.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 399.82861328125,
+    "text": "●​ d) Automate software updates.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 423.12158203125,
+    "text": "37.What is a common security risk with open database backups?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 444.8095703125,
+    "text": "●​ a) Data theft.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 467.30078125,
+    "text": "●​ b) Faster data restoration.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 489.79150390625,
+    "text": "●​ c) Improved encryption.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 512.2822265625,
+    "text": "●​ d) Automated software updates.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 535.57568359375,
+    "text": "38. What is one key reason to perform regular backups?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 557.263671875,
+    "text": "●​ a) Increase query performance.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 579.75439453125,
+    "text": "●​ b) Protect against data loss.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 602.2451171875,
+    "text": "●​ c) Disable unauthorized access.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 624.73583984375,
+    "text": "●​ d) Detect malware infections.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 646.3212890625,
+    "text": "43. ​ What should organizations do after a database breach?",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 669.7177734375,
+    "text": "●​ a) Increase network speed.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 692.20849609375,
+    "text": "●​ b) Conduct a forensic analysis.",
+    "yellow": true
+  },
+  {
+    "page": 7,
+    "y": 714.69873046875,
+    "text": "●​ c) Disable all user accounts.",
+    "yellow": false
+  },
+  {
+    "page": 7,
+    "y": 737.189453125,
+    "text": "●​ d) Upgrade software licenses.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 61.5615234375,
+    "text": "44. ​ What is the role of a firewall during a DDoS attack?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 84.9580078125,
+    "text": "●​ a) Monitor DNS traffic.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 107.4482421875,
+    "text": "●​ b) Block unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 129.93896484375,
+    "text": "●​ c) Disable network encryption.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 152.4296875,
+    "text": "●​ d) Capture user passwords.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 174.015625,
+    "text": "45. ​ What is the common motivation behind DDoS attacks?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 197.41162109375,
+    "text": "●​ a) To conduct network analysis.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 219.90234375,
+    "text": "●​ b) To disrupt services and damage reputation.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 242.3935546875,
+    "text": "●​ c) To install malware.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 264.8837890625,
+    "text": "●​ d) To block antivirus updates.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 286.46875,
+    "text": "46. ​ What is an example of a threat detected via network analysis?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 309.865234375,
+    "text": "●​ a) Abnormal port usage.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 332.35595703125,
+    "text": "●​ b) Software update.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 354.84716796875,
+    "text": "●​ c) Reduced data speed.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 377.337890625,
+    "text": "●​ d) Server restarts.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 398.9228515625,
+    "text": "47. ​ What is the primary goal of risk analysis in cybersecurity?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 422.3193359375,
+    "text": "●​ a) To create firewalls.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 444.8095703125,
+    "text": "●​ b) To identify potential security gaps.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 467.30029296875,
+    "text": "●​ c) To test new software.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 489.79150390625,
+    "text": "●​ d) To install antivirus programs.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 511.376953125,
+    "text": "48. ​ What is the purpose of role-based access control (RBAC)?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 534.7734375,
+    "text": "●​ a) Encrypt network traffic.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 557.263671875,
+    "text": "●​ b) Limit access based on job roles.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 579.75390625,
+    "text": "●​ c) Monitor internet speed.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 602.2451171875,
+    "text": "●​ d) Reduce query time.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 623.83056640625,
+    "text": "49. ​ How can phishing attacks be mitigated?",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 647.22705078125,
+    "text": "●​ a) Providing employee training.",
+    "yellow": true
+  },
+  {
+    "page": 8,
+    "y": 669.7177734375,
+    "text": "●​ b) Using encryption protocols.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 692.2080078125,
+    "text": "●​ c) Disabling firewalls.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 714.69921875,
+    "text": "●​ d) Disabling password policies.",
+    "yellow": false
+  },
+  {
+    "page": 8,
+    "y": 736.2841796875,
+    "text": "50. ​ Which businesses are most susceptible to DDoS attacks?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 62.466796875,
+    "text": "●​ a) Online retailers and gaming companies.",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 84.9580078125,
+    "text": "●​ b) Agricultural companies.",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 107.4482421875,
+    "text": "●​ c) Real estate firms.",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 129.939453125,
+    "text": "●​ d) Local grocery stores.",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 199.31787109375,
+    "text": "MID v2",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 225.58349609375,
+    "text": "1. ​ What is the purpose of encryption keys?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 249.43896484375,
+    "text": "o ​ a) Increase server bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 272.20263671875,
+    "text": "o ​ b) Enable access to encrypted data",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 294.96630859375,
+    "text": "o ​ c) Speed up database queries",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 317.72998046875,
+    "text": "o ​ d) Enhance data compression",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 339.12939453125,
+    "text": "2. ​ Which protocol is vulnerable to DNS reflection attacks?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 362.984375,
+    "text": "o ​ a) FTP",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 385.748046875,
+    "text": "o ​ b) UDP",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 408.51171875,
+    "text": "o ​ c) TCP",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 431.275390625,
+    "text": "o ​ d) SMTP",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 452.67529296875,
+    "text": "3. ​ What is an HTTPS flood?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 476.5302734375,
+    "text": "o ​ a) A malware injection",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 499.2939453125,
+    "text": "o ​ b) An attack on encrypted traffic",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 522.0576171875,
+    "text": "o ​ c) An advanced VPN attack",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 544.8212890625,
+    "text": "o ​ d) A method of encryption",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 566.220703125,
+    "text": "4. ​ Which attack exploits vulnerabilities in SQL databases?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 590.076171875,
+    "text": "o ​ a) Phishing attack",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 612.83984375,
+    "text": "o ​ b) SQL injection",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 635.603515625,
+    "text": "o ​ c) DDoS attack",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 658.3671875,
+    "text": "o ​ d) Keylogger attack",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 679.7666015625,
+    "text": "5. ​ What is the goal of multi-factor authentication (MFA)?",
+    "yellow": false
+  },
+  {
+    "page": 9,
+    "y": 703.62109375,
+    "text": "o ​ a) Require multiple forms of verification",
+    "yellow": true
+  },
+  {
+    "page": 9,
+    "y": 726.384765625,
+    "text": "o ​ b) Monitor unauthorized devices",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 62.92578125,
+    "text": "o ​ c) Disable encryption protocols",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 85.68994140625,
+    "text": "o ​ d) Automate login processes",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 107.08935546875,
+    "text": "6. ​ What is a WPA3 improvement over WPA2?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 130.9443359375,
+    "text": "o ​ a) Lower battery usage",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 153.7080078125,
+    "text": "o ​ b) Easier password recovery",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 176.4716796875,
+    "text": "o ​ c) Better network bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 199.2353515625,
+    "text": "o ​ d) Enhanced encryption",
+    "yellow": true
+  },
+  {
+    "page": 10,
+    "y": 220.634765625,
+    "text": "7. ​ What is the purpose of a vulnerability scanner?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 244.490234375,
+    "text": "o ​ a) Disable unauthorized devices",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 267.25390625,
+    "text": "o ​ b) Monitor network speed",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 290.017578125,
+    "text": "o ​ c) Encrypt all user data",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 312.78125,
+    "text": "o ​ d) Identify potential security weaknesses",
+    "yellow": true
+  },
+  {
+    "page": 10,
+    "y": 334.1806640625,
+    "text": "8. ​ Which tool helps analyze network traffic?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 358.03515625,
+    "text": "o ​ a) Firewall",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 380.798828125,
+    "text": "o ​ b) Wireshark",
+    "yellow": true
+  },
+  {
+    "page": 10,
+    "y": 403.5625,
+    "text": "o ​ c) VPN",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 426.326171875,
+    "text": "o ​ d) Antivirus",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 447.7255859375,
+    "text": "9. ​ What type of access control limits user permissions by role?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 471.5810546875,
+    "text": "o ​ a) DDoS protection",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 494.3447265625,
+    "text": "o ​ b) Role-based access control (RBAC)",
+    "yellow": true
+  },
+  {
+    "page": 10,
+    "y": 517.1083984375,
+    "text": "o ​ c) VPN filtering",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 539.8720703125,
+    "text": "o ​ d) SQL injection",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 561.271484375,
+    "text": "10. ​ What makes WPA3 the most secure Wi-Fi protocol?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 584.66796875,
+    "text": "●​ a) Automated software updates",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 607.158203125,
+    "text": "●​ b) Faster connections",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 629.6484375,
+    "text": "●​ c) Stronger encryption",
+    "yellow": true
+  },
+  {
+    "page": 10,
+    "y": 652.140625,
+    "text": "●​ d) Lower power usage",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 673.7255859375,
+    "text": "11. ​ Which security risk arises from excessive user privileges?",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 697.12109375,
+    "text": "●​ a) Faster server response",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 719.6123046875,
+    "text": "●​ b) Increased encryption levels",
+    "yellow": false
+  },
+  {
+    "page": 10,
+    "y": 742.1025390625,
+    "text": "●​ c) Unauthorized actions",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 62.466796875,
+    "text": "●​ d) Improved query performance",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 84.052734375,
+    "text": "12. ​ What is phishing?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 107.4482421875,
+    "text": "●​ a) Encrypting network packets",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 129.939453125,
+    "text": "●​ b) Sending malicious traffic to a website",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 152.4296875,
+    "text": "●​ c) Tricking users into giving personal information",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 174.919921875,
+    "text": "●​ d) Detecting unauthorized access attempts",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 196.5068359375,
+    "text": "13. ​ What is the main goal of information availability?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 219.90234375,
+    "text": "●​ a) Ensure systems are accessible when needed",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 242.3935546875,
+    "text": "●​ b) Increase system bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 264.8837890625,
+    "text": "●​ c) Encrypt all data during transmission",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 287.3740234375,
+    "text": "●​ d) Limit network access",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 308.9599609375,
+    "text": "14. ​ What is the role of a Data Loss Prevention (DLP) system?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 332.35546875,
+    "text": "●​ a) Encrypt SQL queries",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 354.84765625,
+    "text": "●​ b) Monitor system performance",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 377.337890625,
+    "text": "●​ c) Prevent unauthorized data loss",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 399.828125,
+    "text": "●​ d) Detect malware in backups",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 421.4140625,
+    "text": "15. ​ What is the purpose of network segmentation?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 444.8095703125,
+    "text": "●​ a) Automate login attempts",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 467.30078125,
+    "text": "●​ b) Monitor user behavior",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 489.791015625,
+    "text": "●​ c) Limit the spread of cyberattacks ,",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 512.2822265625,
+    "text": "●​ d) Increase query speed",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 533.8681640625,
+    "text": "16. ​ What is the primary objective of incident response?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 557.263671875,
+    "text": "●​ a) Restore systems and mitigate damage",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 579.75390625,
+    "text": "●​ b) Increase network speed",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 602.2451171875,
+    "text": "●​ c) Automate software updates",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 624.736328125,
+    "text": "●​ d) Encrypt backup data",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 646.3212890625,
+    "text": "17. ​ What is SYN flooding?",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 669.7177734375,
+    "text": "●​ a) An attack that exhausts server resources",
+    "yellow": true
+  },
+  {
+    "page": 11,
+    "y": 692.2080078125,
+    "text": "●​ b) A phishing technique",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 714.69921875,
+    "text": "●​ c) A method of data encryption",
+    "yellow": false
+  },
+  {
+    "page": 11,
+    "y": 737.189453125,
+    "text": "●​ d) A VPN setup issue",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 61.5615234375,
+    "text": "18. ​ What does the term ‘breach analysis’ mean?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 84.9580078125,
+    "text": "●​ a) Running software updates",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 107.4482421875,
+    "text": "●​ b) Investigating how a network was compromised",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 129.939453125,
+    "text": "●​ c) Analyzing encrypted data",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 152.4296875,
+    "text": "●​ d) Automating traffic analysis",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 174.0146484375,
+    "text": "19. ​ What does a MAC filter do?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 197.412109375,
+    "text": "●​ a) Restricts access based on device MAC addresses",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 219.90234375,
+    "text": "●​ b) Monitors CPU usage",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 242.3935546875,
+    "text": "●​ c) Detects phishing attacks",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 264.8837890625,
+    "text": "●​ d) Encrypts network packets",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 286.46875,
+    "text": "20. ​ How does encryption help databases?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 309.865234375,
+    "text": "●​ a) It prevents unauthorized access",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 332.35546875,
+    "text": "●​ b) It allows password recovery",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 354.84765625,
+    "text": "●​ c) It blocks phishing attempts",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 377.337890625,
+    "text": "●​ d) It speeds up queries",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 398.9228515625,
+    "text": "21. ​ What is a R.U.D.Y. attack?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 422.3193359375,
+    "text": "●​ a) A phishing campaign",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 444.8095703125,
+    "text": "●​ b) A slow-rate DDoS attack",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 467.30078125,
+    "text": "●​ c) A ransomware technique",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 489.791015625,
+    "text": "●​ d) A password brute-force attack",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 511.376953125,
+    "text": "22. ​ Which security protocol replaced WEP?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 534.7734375,
+    "text": "●​ a) WPA",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 557.263671875,
+    "text": "●​ b) RSA",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 579.75390625,
+    "text": "●​ c) WPA2",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 602.2451171875,
+    "text": "●​ d) AES",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 623.8310546875,
+    "text": "23. ​ What are SYN cookies used for?",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 647.2265625,
+    "text": "●​ a) Encrypt network data",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 669.7177734375,
+    "text": "●​ b) Monitor phishing attempts",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 692.2080078125,
+    "text": "●​ c) Mitigate SYN flood attacks",
+    "yellow": true
+  },
+  {
+    "page": 12,
+    "y": 714.69921875,
+    "text": "●​ d) Detect keyloggers",
+    "yellow": false
+  },
+  {
+    "page": 12,
+    "y": 736.2841796875,
+    "text": "24. ​ What is the role of access control?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 62.466796875,
+    "text": "●​ a) Automate software updates",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 84.9580078125,
+    "text": "●​ b) Monitor CPU usage",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 107.4482421875,
+    "text": "●​ c) Increase system speed",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 129.939453125,
+    "text": "●​ d) Limit access to authorized users",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 151.5244140625,
+    "text": "25. ​ What is the purpose of WPA?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 174.919921875,
+    "text": "●​ a) Monitor VPN traffic",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 197.412109375,
+    "text": "●​ b) Protect Wi-Fi networks",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 219.90234375,
+    "text": "●​ c) Block DDoS attacks",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 242.3935546875,
+    "text": "●​ d) Encrypt SQL databases",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 263.978515625,
+    "text": "26. ​ What helps prevent SQL injection attacks?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 287.3740234375,
+    "text": "●​ a) Input validation and sanitization",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 309.865234375,
+    "text": "●​ b) MAC filtering",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 332.35546875,
+    "text": "●​ c) Using firewalls",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 354.84765625,
+    "text": "●​ d) VPN services",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 376.4326171875,
+    "text": "27. ​ What is an ICMP flood attack?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 399.828125,
+    "text": "●​ a) A DDoS attack using echo requests",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 422.3193359375,
+    "text": "●​ b) A password cracking method",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 444.8095703125,
+    "text": "●​ c) A phishing scheme",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 467.30078125,
+    "text": "●​ d) A network encryption tool",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 488.8857421875,
+    "text": "28. ​ What is a DNS flood?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 512.2822265625,
+    "text": "●​ a) Malware infection",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 534.7734375,
+    "text": "●​ b) A phishing attempt",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 557.263671875,
+    "text": "●​ c) A DDoS attack targeting DNS servers",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 579.75390625,
+    "text": "●​ d) An SQL injection method",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 601.33984375,
+    "text": "29. ​ Which attack method sends many GET or POST requests?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 624.736328125,
+    "text": "●​ a) HTTP flood",
+    "yellow": true
+  },
+  {
+    "page": 13,
+    "y": 647.2265625,
+    "text": "●​ b) Phishing",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 669.7177734375,
+    "text": "●​ c) SQL injection",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 692.2080078125,
+    "text": "●​ d) SYN flood",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 713.7939453125,
+    "text": "30. ​ What is t\"he purpose of a security audit?",
+    "yellow": false
+  },
+  {
+    "page": 13,
+    "y": 737.189453125,
+    "text": "●​ a) Monitor CPU usage",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 62.466796875,
+    "text": "●​ b) Automate system backups",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 84.9580078125,
+    "text": "●​ c) Assess compliance with security policies",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 107.4482421875,
+    "text": "●​ d) Increase bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 129.0341796875,
+    "text": "31. ​ What is Wi-Fi MAC filtering?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 152.4296875,
+    "text": "●​ a) Allows or blocks devices based on MAC addresses",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 174.919921875,
+    "text": "●​ b) Encrypts passwords",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 197.412109375,
+    "text": "●​ c) Blocks SQL injections",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 219.90234375,
+    "text": "●​ d) Monitors system uptime",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 241.48828125,
+    "text": "32. ​ What is a botnet?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 264.8837890625,
+    "text": "●​ a) A network of malware-infected devices",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 287.3740234375,
+    "text": "●​ b) An encryption protocol",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 309.865234375,
+    "text": "●​ c) A password manager",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 332.35546875,
+    "text": "●​ d) A VPN service",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 353.9423828125,
+    "text": "33. ​ What are SYN flood attacks designed to do?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 377.337890625,
+    "text": "●​ a) Install spyware",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 399.828125,
+    "text": "●​ b) Exhaust server resources",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 422.3193359375,
+    "text": "●​ c) Encrypt network traffic",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 444.8095703125,
+    "text": "●​ d) Increase query speed",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 466.3955078125,
+    "text": "34. ​ What does a firewall do?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 489.791015625,
+    "text": "●​ a) Encrypts network traffic",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 512.2822265625,
+    "text": "●​ b) Blocks unauthorized access",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 534.7734375,
+    "text": "●​ c) Detects SQL injections",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 557.263671875,
+    "text": "●​ d) Monitors CPU usage",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 578.8486328125,
+    "text": "35. ​ What is the difference between WPA2 and WPA3?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 602.2451171875,
+    "text": "●​ a) WPA3 disables VPN access",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 624.736328125,
+    "text": "●​ b) WPA3 offers stronger encryption",
+    "yellow": true
+  },
+  {
+    "page": 14,
+    "y": 647.2265625,
+    "text": "●​ c) WPA3 is older than WPA2",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 669.7177734375,
+    "text": "●​ d) WPA3 requires less bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 691.302734375,
+    "text": "36. ​ How do DLP systems protect organizations?",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 714.69921875,
+    "text": "●​ a) Monitor network speed",
+    "yellow": false
+  },
+  {
+    "page": 14,
+    "y": 737.189453125,
+    "text": "●​ b) Encrypt user accounts",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 62.466796875,
+    "text": "●​ c) Prevent unauthorized data loss",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 84.9580078125,
+    "text": "●​ d) Block phishing emails",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 106.54296875,
+    "text": "37. ​ Which businesses are most vulnerable to DDoS attacks?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 129.939453125,
+    "text": "●​ a) Manufacturing plants",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 152.4296875,
+    "text": "●​ b) Financial institutions",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 174.919921875,
+    "text": "●​ c) Local restaurants",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 197.412109375,
+    "text": "●​ d) Farms",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 218.9970703125,
+    "text": "38. ​ What is HTTPS used for?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 242.3935546875,
+    "text": "●​ a) Disable firewalls",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 264.8837890625,
+    "text": "●​ b) Encrypt web traffic",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 287.3740234375,
+    "text": "●​ c) Optimize network speed",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 309.865234375,
+    "text": "●​ d) Block spam",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 331.4501953125,
+    "text": "39. ​ What is the primary purpose of encryption?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 354.84765625,
+    "text": "●​ a) Improve network speed",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 377.337890625,
+    "text": "●​ b) Automate software updates",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 399.828125,
+    "text": "●​ c) Protect data from unauthorized access",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 422.3193359375,
+    "text": "●​ d) Monitor CPU usage",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 443.9052734375,
+    "text": "40. ​ What is corporate espionage?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 467.30078125,
+    "text": "●​ a) Encrypting traffic",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 489.791015625,
+    "text": "●​ b) Stealing confidential data",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 512.283203125,
+    "text": "●​ c) Monitoring email servers",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 534.7724609375,
+    "text": "●​ d) Blocking malware",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 556.3583984375,
+    "text": "41. ​ What is the main purpose of forensic analysis in cybersecurity?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 579.7548828125,
+    "text": "●​ a) Automate system updates",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 602.244140625,
+    "text": "●​ b) Encrypt network logs",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 624.736328125,
+    "text": "●​ c) Identify software vulnerabilities",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 647.2265625,
+    "text": "●​ d) Reconstruct events from a security breach",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 668.8115234375,
+    "text": "42. ​ What does role-based access control (RBAC) achieve?",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 692.2080078125,
+    "text": "●​ a) Disables unauthorized Wi-Fi connections",
+    "yellow": false
+  },
+  {
+    "page": 15,
+    "y": 714.69921875,
+    "text": "●​ b) Limits access based on user roles",
+    "yellow": true
+  },
+  {
+    "page": 15,
+    "y": 737.1904296875,
+    "text": "●​ c) Automates database queries",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 62.466796875,
+    "text": "●​ d) Encrypts all network traffic",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 84.0517578125,
+    "text": "43. ​ What is the first step in incident response?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 107.4482421875,
+    "text": "●​ a) Encrypt data backups",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 129.939453125,
+    "text": "●​ b) Restore network speed",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 152.4306640625,
+    "text": "●​ c) Identify the incident",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 174.919921875,
+    "text": "●​ d) Disable all user accounts",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 196.5068359375,
+    "text": "44. ​ How do SYN cookies help protect systems?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 219.90234375,
+    "text": "●​ a) Speed up packet transmission",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 242.392578125,
+    "text": "●​ b) Mitigate SYN flood attacks",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 264.8837890625,
+    "text": "●​ c) Encrypt IP addresses",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 287.375,
+    "text": "●​ d) Disable unused network ports",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 308.9599609375,
+    "text": "45. ​ What is the impact of DNS reflection attacks?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 332.35546875,
+    "text": "●​ a) Encrypt server data",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 354.84765625,
+    "text": "●​ b) Overload the target with amplified traffic",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 377.3369140625,
+    "text": "●​ c) Disable antivirus software",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 399.828125,
+    "text": "●​ d) Scan for open ports",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 421.4140625,
+    "text": "46. ​ What makes IoT devices vulnerable to cyberattacks?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 444.810546875,
+    "text": "●​ a) They are expensive to secure.",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 467.30078125,
+    "text": "●​ b) They often lack strong security protocols",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 489.791015625,
+    "text": "●​ c) They block unauthorized traffic by default.",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 512.283203125,
+    "text": "●​ d) They use encrypted connections.",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 533.8671875,
+    "text": "47. ​ What helps detect unauthorized access attempts?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 557.263671875,
+    "text": "●​ a) Using MAC filtering",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 579.7548828125,
+    "text": "●​ b) Increasing bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 602.244140625,
+    "text": "●​ c) Analyzing network traffic logs",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 624.736328125,
+    "text": "●​ d) Disabling encryption protocols",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 646.3212890625,
+    "text": "48. ​ What does WPA stand for?",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 669.716796875,
+    "text": "●​ a) Wireless Protected Access",
+    "yellow": true
+  },
+  {
+    "page": 16,
+    "y": 692.2080078125,
+    "text": "●​ b) Web Page Access",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 714.69921875,
+    "text": "●​ c) Wi-Fi Protected Area",
+    "yellow": false
+  },
+  {
+    "page": 16,
+    "y": 737.1904296875,
+    "text": "●​ d) Wireless Protocol Agreement",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 61.5615234375,
+    "text": "49. ​ How does WPA3 improve Wi-Fi security?",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 84.95703125,
+    "text": "●​ a) Introduces stronger encryption and protects against weak passwords",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 107.4482421875,
+    "text": "●​ b) Replaces MAC filtering",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 129.939453125,
+    "text": "●​ c) Requires fewer authentication steps",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 152.4306640625,
+    "text": "●​ d) Uses weaker encryption for faster performance",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 196.5068359375,
+    "text": "50. ​ What is MAC filtering used for?",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 219.90234375,
+    "text": "●​ a) Monitor database performance",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 242.392578125,
+    "text": "●​ b) Allow or block devices based on their MAC addresses",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 264.8837890625,
+    "text": "●​ c) Encrypt network traffic",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 287.375,
+    "text": "●​ d) Increase bandwidth",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 354.208984375,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 376.669921875,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 399.130859375,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 423.193359375,
+    "text": "END v1",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 439.818359375,
+    "text": "1. Why is proper network administration crucial for organizations?",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 455.2607421875,
+    "text": "A. It simplifies the process of connecting individual computers and devices.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 470.701171875,
+    "text": "B. Effective network administration ensures the proper functioning of information systems within an",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 486.14453125,
+    "text": "organization.",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 501.5859375,
+    "text": "C. Network administration focuses primarily on user convenience and troubleshooting technical",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 517.02734375,
+    "text": "issues.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 532.4697265625,
+    "text": "D. It eliminates the need for physical security measures to protect IT infrastructure.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 563.353515625,
+    "text": "2. What are the three main categories of network management software?",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 578.794921875,
+    "text": "A. Network management platforms, system administration tools, and user authentication software.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 594.23828125,
+    "text": "B. Proprietary software from network hardware vendors, open-source network management tools,",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 609.6787109375,
+    "text": "and cloud-based solutions.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 625.12109375,
+    "text": "C. Network management platforms, management applications from hardware manufacturers, and",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 640.5634765625,
+    "text": "third-party software for specific tasks.",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 656.00390625,
+    "text": "D. Operating system management tools, network security software, and user productivity",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 671.447265625,
+    "text": "applications.",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 702.330078125,
+    "text": "3. What does a Network Management Platform (NMP) typically offer to network administrators?",
+    "yellow": false
+  },
+  {
+    "page": 17,
+    "y": 717.7724609375,
+    "text": "A. NMPS provide a centralized platform for managing and automating various network",
+    "yellow": true
+  },
+  {
+    "page": 17,
+    "y": 733.21484375,
+    "text": "administration tasks.",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 63.26953125,
+    "text": "B. Network Management Platforms are software tools designed specifically for troubleshooting",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 78.7109375,
+    "text": "network connectivity issues.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 94.1533203125,
+    "text": "C. NMPS offer a standardized interface for configuring different network devices from various",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 109.595703125,
+    "text": "manufacturers.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 125.037109375,
+    "text": "D. Network Management Platforms are primarily used for collecting and analyzing network",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 140.478515625,
+    "text": "performance data.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 171.3623046875,
+    "text": "4. What is the primary benefit of using Network Address Translation (NAT) for network security?",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 186.8046875,
+    "text": "A. NAT encrypts all data traffic traveling between the internal network and the internet.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 202.2470703125,
+    "text": "B. It reduces the number of public IP addresses needed, making it harder for attackers to identify",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 217.6875,
+    "text": "specific targets.",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 233.130859375,
+    "text": "C. NAT simplifies the process of managing firewalls and intrusion detection systems.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 248.572265625,
+    "text": "D. Network Address Translation offers a more secure alternative to using virtual private networks",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 264.013671875,
+    "text": "(VPNs).",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 293.1904296875,
+    "text": "5. What is the role of an intrusion detection system (IDS) in network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 310.33984375,
+    "text": "A. An IDS encrypts all data traffic on the network to prevent unauthorized access.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 325.78125,
+    "text": "B. It continuously monitors network activity for suspicious behavior and potential intrusions.",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 341.224609375,
+    "text": "C. The primary function of an IDS is to filter incoming and outgoing traffic based on predefined",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 354.95703125,
+    "text": "security policies. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 372.107421875,
+    "text": "D. Intrusion detection systems are designed to manage and authenticate user access to network",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 387.5498046875,
+    "text": "resources.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 418.43359375,
+    "text": "6. How does whitelisting improve network security compared to blacklisting?",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 432.1669921875,
+    "text": "A. Whitelisting allows access to all websites except for those specifically blocked on the blacklist. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 447.6083984375,
+    "text": "B. Both whitelisting and blacklisting offer equivalent levels of security for network access. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 464.7587890625,
+    "text": "C. Whitelisting requires less ongoing maintenance compared to managing a blacklist of unauthorized",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 478.4931640625,
+    "text": "sites. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 495.642578125,
+    "text": "D. It offers a more comprehensive approach by restricting access only to pre-approved websites.",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 524.8193359375,
+    "text": "7. What is the purpose of using a proxy server for internet access from workstations? ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 541.9677734375,
+    "text": "A. It allows for centralized control and monitoring of outgoing traffic to identify potential security",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 555.7021484375,
+    "text": "risks ​",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 571.14453125,
+    "text": "B. A proxy server encrypts all data traffic between user devices and the internet. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 586.5849609375,
+    "text": "C. Proxy servers function by translating private IP addresses into public addresses for internet access. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 603.736328125,
+    "text": "D. The primary function of a proxy server is to improve the overall speed and performance of web",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 619.177734375,
+    "text": "browsing.",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 650.0615234375,
+    "text": "8. What security benefit does network segmentation offer?",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 663.7958984375,
+    "text": "A. Network segmentation simplifies the process of network troubleshooting and maintenance. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 680.9453125,
+    "text": "B. By dividing the network into functional units, it limits the potential damage caused by a security",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 696.38671875,
+    "text": "breach in one segment.",
+    "yellow": true
+  },
+  {
+    "page": 18,
+    "y": 710.1220703125,
+    "text": "C. Network segmentation eliminates the need for firewalls and other network security controls. ​",
+    "yellow": false
+  },
+  {
+    "page": 18,
+    "y": 727.2705078125,
+    "text": "D. It reduces the overall complexity of network management and administration tasks.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 63.26953125,
+    "text": "9. What is the main principle to secure Wi-Fi networks?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 78.7109375,
+    "text": "A. To make attacks less profitable for attackers and to completely block any unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 94.1533203125,
+    "text": "B. To make successful attacks effortless.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 109.595703125,
+    "text": "C. To hide the network name (SSID).",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 125.037109375,
+    "text": "D. To make attacks more profitable for attackers.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 155.921875,
+    "text": "10. Why is Wi-Fi network security important?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 171.3623046875,
+    "text": "A. To prevent users from connecting to the network.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 186.8046875,
+    "text": "B. To maintain a strong Wi-Fi signal.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 202.2470703125,
+    "text": "C. To protect data from unauthorized access and eavesdropping.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 217.6875,
+    "text": "D. To limit the number of devices that can connect.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 248.572265625,
+    "text": "11. What is the document that defines the Enhanced Open (OWE) standard?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 264.013671875,
+    "text": "A. WPA3 security protocol specification.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 279.4560546875,
+    "text": "B. Internet Engineering Task Force RFC 8110.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 294.8984375,
+    "text": "C. MAC address filtering access control list.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 308.6318359375,
+    "text": "D. Rogue access point detection guidelines. ​",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 341.224609375,
+    "text": "12. Besides encryption and network hiding, what other methods can improve Wi-Fi security",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 356.6650390625,
+    "text": "indirectly?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 372.107421875,
+    "text": "A. Disabling internet access for all devices.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 387.5498046875,
+    "text": "B. Increasing the number of access points.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 402.990234375,
+    "text": "C. Using wired connections whenever possible.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 418.43359375,
+    "text": "D. Blocking all unknown MAC addresses.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 449.31640625,
+    "text": "13. How does increasing the number of access points make it harder for attackers to intercept data?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 464.7587890625,
+    "text": "A. It masks the SSID from being detected.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 480.201171875,
+    "text": "B. It requires attackers to be closer to the network.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 495.642578125,
+    "text": "C. It encrypts data packets with multiple layers.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 511.083984375,
+    "text": "D. It disrupts the connection attempts of unauthorized devices.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 541.9677734375,
+    "text": "14. How does Client Steering prioritize network bands for device connections?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 557.41015625,
+    "text": "A. It prioritizes the 5 GHz band for faster data transfer speeds.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 572.8525390625,
+    "text": "B. It always connects devices to the 2.4 GHz band for better stability.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 588.29296875,
+    "text": "C. It assigns devices to whichever band has the least congestion.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 603.736328125,
+    "text": "D. It requires manual configuration for each device to choose a band.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 634.619140625,
+    "text": "15. What is the main drawback of a single access point with a circular signal pattern for Wi-Fi",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 650.0615234375,
+    "text": "coverage?",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 665.50390625,
+    "text": "A. It cannot differentiate between authorized and unauthorized devices.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 680.9453125,
+    "text": "B. The signal strength is too weak for long-range connections.",
+    "yellow": false
+  },
+  {
+    "page": 19,
+    "y": 696.38671875,
+    "text": "C. It creates blind spots within buildings and extends beyond the desired area.",
+    "yellow": true
+  },
+  {
+    "page": 19,
+    "y": 711.830078125,
+    "text": "D. It is more susceptible to interference from external sources.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 61.5615234375,
+    "text": "16. What is the primary function of Auto-Healing in a Wi-Fi network? ​",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 78.7109375,
+    "text": "A. To automatically adjust the Wi-Fi password for increased security.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 94.1533203125,
+    "text": "B. To optimize signal strength and coverage by adjusting access point power.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 109.595703125,
+    "text": "C. To identify and block unauthorized access points impersonating the network",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 125.037109375,
+    "text": "D. To prioritize internet traffic for specific devices connected to the network.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 155.921875,
+    "text": "17. Why are client-side attacks becoming increasingly dangerous for enterprises?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 171.3623046875,
+    "text": "A. Enterprises have less control over user devices compared to their own servers.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 186.8046875,
+    "text": "B. Because they target outdated server-side security measures.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 202.2470703125,
+    "text": "C. There is a growing number of scripts loaded from third-parties on websites.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 215.9794921875,
+    "text": "●​ D. Client-side security solutions are not as effective as server-side solutions.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 248.572265625,
+    "text": "18. What type of data handled on the client-side makes it a target for attackers?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 264.013671875,
+    "text": "A. Website layout and design elements",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 279.455078125,
+    "text": "B. Login credentials for social media accounts",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 294.8984375,
+    "text": "C. Anonymized browsing history data",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 310.33984375,
+    "text": "D. Personally identifiable information (PII)",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 341.224609375,
+    "text": "19. Which of the following is NOT recommended as a client-side attack prevention strategy?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 356.666015625,
+    "text": "A. Regularly updating software and applications on the client-side.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 370.3994140625,
+    "text": "B. Implementing Content Security Policies (CSPs) to control script behavior. ​",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 387.548828125,
+    "text": "C. Storing sensitive website data in a dedicated and easily accessible meta field.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 402.990234375,
+    "text": "D. Splitting applications into smaller, more isolated components.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 432.1669921875,
+    "text": "20. Why is protecting first-party JavaScript from tampering attempts important? ​",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 449.31640625,
+    "text": "A. To prevent unauthorized modification of website design elements.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 464.759765625,
+    "text": "B. To ensure the proper functionality and behavior of website features.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 480.201171875,
+    "text": "C. To safeguard sensitive information stored within the JavaScript code.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 495.642578125,
+    "text": "D. To comply with licensing agreements for third-party libraries used in the code.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 526.52734375,
+    "text": "21. What is the main technique used in a Cross-Site Scripting (XSS) attack?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 541.966796875,
+    "text": "A. Injecting malicious code into a trusted website.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 557.41015625,
+    "text": "B. Exploiting weaknesses in user authentication protocols.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 572.853515625,
+    "text": "C. Tricking users into downloading infected software attachments.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 588.29296875,
+    "text": "D. Disrupting communication between a web server and a user's browser.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 619.177734375,
+    "text": "22. What is the similarity between XSS attacks and Malvertising attacks?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 634.619140625,
+    "text": "A. They both target vulnerabilities in server-side security measures.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 650.060546875,
+    "text": "B. They both rely on social engineering tactics to trick users.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 665.50390625,
+    "text": "C. They both involve injecting malicious code into legitimate websites.",
+    "yellow": true
+  },
+  {
+    "page": 20,
+    "y": 680.9453125,
+    "text": "D. They both require users to click on suspicious links or attachments.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 711.830078125,
+    "text": "23. What is the BEST way to protect against XSS and Malvertising attacks?",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 727.271484375,
+    "text": "A. Relying solely on web browser security settings and extensions.",
+    "yellow": false
+  },
+  {
+    "page": 20,
+    "y": 742.712890625,
+    "text": "B. Combining server-side security measures with user awareness training.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 63.26953125,
+    "text": "C. Installing antivirus software that specifically targets web-based threats.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 78.7109375,
+    "text": "D. Avoiding all online interactions with websites that display advertisements.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 109.595703125,
+    "text": "24. Why are web applications becoming increasingly targeted by attackers?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 125.037109375,
+    "text": "A. They are not more complex and have more vulnerabilities than traditional applications.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 140.478515625,
+    "text": "B. They often store sensitive customer data that attackers can exploit.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 155.921875,
+    "text": "C. They are not easier to access remotely compared to internal business applications.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 171.361328125,
+    "text": "D. They require more maintenance and security updates compared to other software.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 202.248046875,
+    "text": "25. What is the primary function of a Web Application Firewall (WAF)?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 217.6875,
+    "text": "A. To encrypt data communication between the web application and users.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 233.130859375,
+    "text": "B. To continuously monitor user activity and identify suspicious behavior.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 248.572265625,
+    "text": "C. To detect and block attacks targeting vulnerabilities in the application.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 264.013671875,
+    "text": "D. To prevent unauthorized access attempts to the database where sensitive data is stored.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 294.8984375,
+    "text": "26. Why is it important to avoid connecting to untrusted Wi-Fi networks or public charging stations?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 310.33984375,
+    "text": "A. They may be used to intercept data communication between your device and the internet.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 325.78125,
+    "text": "B. They can damage your device's hardware due to unstable power fluctuations.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 341.224609375,
+    "text": "C. They might force your device to automatically download and install malicious apps.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 356.666015625,
+    "text": "D. They typically have slower internet connection speeds compared to private networks.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 387.548828125,
+    "text": "27. What are some of the potential sources for malicious mobile applications?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 402.990234375,
+    "text": "A. Only from unofficial third-party app stores.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 418.43359375,
+    "text": "B. Only from obscure websites offering downloadable APK files.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 433.875,
+    "text": "C. Rarely from official app stores like Google Play or App Store, but also possible.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 449.31640625,
+    "text": "D. Never from official app stores, as they have perfect security checks.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 480.201171875,
+    "text": "28. What is the main advantage an attacker gains by controlling the communication channel",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 495.642578125,
+    "text": "between a mobile app and its server?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 511.083984375,
+    "text": "A. To disable updates for the app and prevent the user from patching vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 526.52734375,
+    "text": "B. To steal login credentials and other sensitive data transmitted between the app and server.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 541.966796875,
+    "text": "C. To directly infect the user's device with additional malware.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 557.41015625,
+    "text": "D. To gain unauthorized access to the user's other installed mobile applications.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 588.29296875,
+    "text": "29. Deeplinks are special links that can trigger actions within a mobile app. How can deeplinks be",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 603.736328125,
+    "text": "exploited in a mobile app attack?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 619.177734375,
+    "text": "A. By tricking the user into clicking on a deeplink that redirects them to a phishing website.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 634.619140625,
+    "text": "B. By forcing the download of a malicious app disguised as a legitimate update.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 650.060546875,
+    "text": "C. By exploiting vulnerabilities in the code that handles deeplink processing within the app.",
+    "yellow": true
+  },
+  {
+    "page": 21,
+    "y": 665.50390625,
+    "text": "D. Deeplinks cannot be used for malicious purposes because they require user confirmation.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 696.38671875,
+    "text": "30. What is the most important security practice mobile app developers should implement to reduce",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 711.830078125,
+    "text": "vulnerabilities?",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 727.271484375,
+    "text": "A. Restricting user access to certain features and functionalities within the app.",
+    "yellow": false
+  },
+  {
+    "page": 21,
+    "y": 742.712890625,
+    "text": "B. Implementing a security development lifecycle (SDL.) with regular security testing.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 63.26953125,
+    "text": "C. Focusing on adding new features and functionalities to meet user demands quickly.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 78.7109375,
+    "text": "D. Encouraging users to report any bugs or suspicious behavior they encounter in the app",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 109.595703125,
+    "text": "31. What is penetration testing designed to achieve?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 125.037109375,
+    "text": "A. To identify and fix all possible vulnerabilities in a system.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 140.478515625,
+    "text": "B. To simulate real-world attacks and expose weaknesses in a system's defenses.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 155.921875,
+    "text": "C. To replace other security testing methods entirely.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 171.361328125,
+    "text": "D. To improve the user experience of a system by identifying usability issues.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 202.248046875,
+    "text": "32. What is a key difference between penetration testing and a real hacking attempt?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 217.6875,
+    "text": "A. Penetration testers have permission to conduct the test, while hackers don't.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 233.130859375,
+    "text": "B. Penetration testers always aim to steal sensitive data, while hackers may not.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 248.572265625,
+    "text": "C. Penetration testers use more advanced hacking tools than real hackers.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 264.013671875,
+    "text": "D. Penetration testers only exploit a limited number of vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 294.8984375,
+    "text": "33. How do vulnerability scanners typically identify security weaknesses in a system?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 310.33984375,
+    "text": "A. By comparing the system's configuration to a database of best security practices.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 325.78125,
+    "text": "B. By manually reviewing the system's code for potential security flaws.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 341.224609375,
+    "text": "C. By searching for specific keywords and phrases related to security vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 356.666015625,
+    "text": "D. By mimicking real-world attacks and exploiting known vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 385.8408203125,
+    "text": "34. What is a disadvantage of penetration testing with a black-box approach? ​",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 401.2822265625,
+    "text": "A. It requires testers to have in-depth knowledge of the system's internal workings. ​",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 416.7255859375,
+    "text": "B. It may miss some vulnerabilities due to limited information and time constraints. ​",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 432.1669921875,
+    "text": "C. It is more expensive to conduct compared to other penetration testing methods. ​",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 449.31640625,
+    "text": "D. It is less effective at identifying social engineering vulnerabilities than other approaches",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 480.201171875,
+    "text": "35. What is the main purpose of the reporting phase in a manual penetration testing process?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 495.642578125,
+    "text": "A. To document the testing methods used and provide recommendations for improvement.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 511.083984375,
+    "text": "B. To automatically generate reports on identified vulnerabilities without human analysis.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 526.52734375,
+    "text": "C. To erase all traces of the penetration test and avoid leaving evidence for attackers.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 541.966796875,
+    "text": "D. To assign blame to specific employees for security weaknesses identified during testing.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 572.853515625,
+    "text": "36. What is a limitation of automated penetration testing tools?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 588.29296875,
+    "text": "A. They may not be able to detect newly discovered vulnerabilities not yet included in their",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 603.736328125,
+    "text": "databases.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 619.177734375,
+    "text": "B. They require a significant investment in hardware and software resources to run effectively.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 634.619140625,
+    "text": "C. They are difficult to learn and use, requiring extensive training for security professionals.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 650.060546875,
+    "text": "D. They are more likely to miss vulnerabilities due to human error during the testing process.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 680.9453125,
+    "text": "37. What is the main difference between penetration testing and vulnerability assessment?",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 696.38671875,
+    "text": "A. Penetration testing destroys the system, while vulnerability assessment repairs vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 711.830078125,
+    "text": "B. Penetration testing exploits vulnerabilities, while vulnerability assessment identifies them.",
+    "yellow": true
+  },
+  {
+    "page": 22,
+    "y": 727.271484375,
+    "text": "C. Penetration testing focuses on social engineering, while vulnerability assessment focuses on",
+    "yellow": false
+  },
+  {
+    "page": 22,
+    "y": 742.712890625,
+    "text": "technical flaws.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 63.26953125,
+    "text": "D. Penetration testing is automated, while vulnerability assessment is manual.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 94.154296875,
+    "text": "38. What is a disadvantage of a black-box penetration testing approach?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 109.595703125,
+    "text": "A. It requires testers to have in-depth knowledge of the system.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 125.037109375,
+    "text": "B. It may miss vulnerabilities due to limited information and time constraints.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 140.478515625,
+    "text": "C. It is more expensive to conduct compared to other approaches.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 155.921875,
+    "text": "D. It is less effective at social engineering assessments than other approaches.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 186.8046875,
+    "text": "39. What is the main purpose of social engineering methods used in penetration testing?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 202.248046875,
+    "text": "A. To identify and exploit all possible vulnerabilities in a system.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 217.6875,
+    "text": "B. To assess the effectiveness of existing security awareness training programs.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 233.130859375,
+    "text": "C. To simulate how attackers might use social manipulation to gain access to a system.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 248.572265625,
+    "text": "D. To evaluate the complexity of patching newly discovered vulnerabilities.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 279.455078125,
+    "text": "40. What is the purpose of multi-factor authentication compared to single-factor authentication?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 294.8984375,
+    "text": "A. To simplify the login process for users.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 310.33984375,
+    "text": "B. To improve system performance and speed.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 325.78125,
+    "text": "C. To track user activity and identify suspicious behavior.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 341.224609375,
+    "text": "D. To provide an additional layer of security by requiring multiple verification factors.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 372.107421875,
+    "text": "41. What does authorization determine (after successful authentication)?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 387.548828125,
+    "text": "A. The user's unique identifier within the system.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 402.990234375,
+    "text": "B. The method used for user authentication (password, token, etc.).",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 418.43359375,
+    "text": "C. The specific functions and data a user can access within the application.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 433.875,
+    "text": "D. Whether the user's account is active or disabled.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 464.759765625,
+    "text": "42. What is the main purpose of horizontal access control?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 478.4931640625,
+    "text": "A. To grant access to specific resources based on individual user rights. ​",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 495.642578125,
+    "text": "B. To limit user permissions based on contextual factors like location.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 511.083984375,
+    "text": "C. To restrict access based on a user's role within the system.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 526.52734375,
+    "text": "D. To prevent users from performing actions in the wrong order.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 557.41015625,
+    "text": "43. What are the four ways to handle risks identified during the risk management process?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 572.853515625,
+    "text": "A. Ignore, avoid, mitigate, transfer.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 588.29296875,
+    "text": "B. Eliminate, reduce, share, accept.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 603.736328125,
+    "text": "C. Detect, prevent, investigate, remediate.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 619.177734375,
+    "text": "D. Block, whitelist, blacklist, sandbox.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 650.060546875,
+    "text": "44. What are the four main categories of information security controls?",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 665.50390625,
+    "text": "A. Preventive, detective, corrective, and audit controls.",
+    "yellow": true
+  },
+  {
+    "page": 23,
+    "y": 680.9453125,
+    "text": "B. Compliance controls, physical controls, administrative controls, and monitoring controls.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 696.38671875,
+    "text": "C. Network segmentation, user authentication, firewalls, and anti-virus software.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 711.830078125,
+    "text": "D. Risk analysis, threat detection, incident response, and vulnerability management.",
+    "yellow": false
+  },
+  {
+    "page": 23,
+    "y": 742.712890625,
+    "text": "45. Why is it important to encrypt data and use secure channels for transmission?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 63.26953125,
+    "text": "A. To improve network performance and data transfer speeds.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 78.7109375,
+    "text": "B. To ensure data compatibility with different software applications.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 94.154296875,
+    "text": "C. To make data unreadable in case of interception during transmission or theft.",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 109.595703125,
+    "text": "D. To simplify the process of data backup and recovery in case of emergencies.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 140.478515625,
+    "text": "46. What security principle emphasized when discussing the process of revoking compromised user",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 155.921875,
+    "text": "credentials?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 171.361328125,
+    "text": "A. The importance of strong password policies and regular password changes.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 186.8046875,
+    "text": "B. The need for prompt action to minimize potential damage from unauthorized access.",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 202.248046875,
+    "text": "C. The benefit of using multi-factor authentication for all user accounts.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 217.6875,
+    "text": "D. The importance of educating users on how to identify phishing attempts.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 248.572265625,
+    "text": "47. What is the primary function of preventive controls?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 264.013671875,
+    "text": "A. To identify and investigate security incidents after they occur.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 279.455078125,
+    "text": "B. To prevent security incidents from happening in the first place.",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 294.8984375,
+    "text": "C. To collect evidence for forensic analysis and legal proceedings.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 310.33984375,
+    "text": "D. To assess the damage caused by a security incident and implement corrective actions.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 341.224609375,
+    "text": "48. Why are audit controls sometimes neglected by organizations?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 356.666015625,
+    "text": "A. They are complex to implement and require specialized skills.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 372.107421875,
+    "text": "B. They are not as effective as other types of controls in preventing security incidents.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 387.548828125,
+    "text": "C. They can be disruptive to daily operations and workflow.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 402.990234375,
+    "text": "D. They are often seen as less important than other security controls.",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 433.875,
+    "text": "49. What is the main benefits of mitigating a risk?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 447.6083984375,
+    "text": "A. It completely eliminates the possibility of the risk ever happening. ​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 463.0517578125,
+    "text": "B. It transfers the responsibility for managing the risk to a third party. ​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 478.4931640625,
+    "text": "C. It reduces the likelihood or impact of the risk on the organization. ​",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 495.642578125,
+    "text": "D. It simplifies the process of responding to security incidents.",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 526.52734375,
+    "text": "50. What is the main benefit of role-based authorization?",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 541.966796875,
+    "text": "A. It simplifies user management by granting access based on pre-defined roles",
+    "yellow": true
+  },
+  {
+    "page": 24,
+    "y": 557.41015625,
+    "text": "B. It eliminates the  need for passwords ans tokens for user authentication",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 572.853515625,
+    "text": "C. It provides a secure way to access resources using tokens instead of usernames",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 588.29296875,
+    "text": "D. It requires less configuration compared to Access Control Lists (ACLs)",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 602.0283203125,
+    "text": "​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 619.619140625,
+    "text": "END v2",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 647.7197265625,
+    "text": "1. ​ What is the benefit of a three-tier network administration scheme compared to a",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 663.1611328125,
+    "text": "manager-agent architecture? ​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 680.310546875,
+    "text": "A. It eliminates the need for dedicated agent software to be installed on individual network",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 694.0439453125,
+    "text": "devices. ​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 711.1953125,
+    "text": "B. The three-tier scheme offers a more centralized approach to network management",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 724.9287109375,
+    "text": "compared to the manager-agent model. ​",
+    "yellow": false
+  },
+  {
+    "page": 24,
+    "y": 742.078125,
+    "text": "C. This architecture simplifies network administration tasks by reducing the number of",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 61.5615234375,
+    "text": "components involved. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 78.7109375,
+    "text": "D. The three-tier scheme distributes management responsibilities across different network",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 94.154296875,
+    "text": "nodes for improved efficiency.",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 147.3291015625,
+    "text": "2. ​ How did the emergence of corporate networks impact the role of network administration? ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 164.478515625,
+    "text": "A. Corporate networks eliminated the need for dedicated network administrators by",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 178.2138671875,
+    "text": "automating management tasks. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 195.361328125,
+    "text": "B. Network administration became less complex as the focus shifted towards managing",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 209.0966796875,
+    "text": "individual user devices. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 226.248046875,
+    "text": "C. With the rise of corporate networks, network administration became an integrated part of",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 239.9794921875,
+    "text": "overall systems management. ​",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 257.130859375,
+    "text": "D. The need for network administration has diminished as cloud-based solutions offer",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 272.572265625,
+    "text": "simplified network management tools.",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 325.7470703125,
+    "text": "3. ​ Why are Network Management Platforms considered outdated? ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 341.1904296875,
+    "text": "A. NMPs lack the capability to manage modern network devices and software applications. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 356.6318359375,
+    "text": "B. They require a high level of technical expertise to configure and operate effectively. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 373.78125,
+    "text": "C. Network Management Platforms are not compatible with cloud-based network",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 387.5166015625,
+    "text": "architectures. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 404.666015625,
+    "text": "D. Modern network management emphasizes a holistic approach, focusing on business",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 420.107421875,
+    "text": "processes rather than individual network components.",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 473.2822265625,
+    "text": "4. ​ How do firewalls contribute to network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 488.7255859375,
+    "text": "A. Firewalls can completely prevent all unauthorized access attempts to the network. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 504.1669921875,
+    "text": "B. They function by encrypting data packets to ensure secure communication channels. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 521.31640625,
+    "text": "C. Firewalls help protect against external attacks by filtering incoming and outgoing traffic",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 535.0517578125,
+    "text": "based on predefined rules. ​",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 552.201171875,
+    "text": "D. Firewalls are primarily used to monitor network activity and detect suspicious behavior.",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 605.3759765625,
+    "text": "5. ​ What advantage do virtual private networks (VPNs) offer in terms of network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 620.8193359375,
+    "text": "A. VPNs eliminate the need for firewalls and other network security measures. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 637.966796875,
+    "text": "B. They provide a secure tunnel for data transmission by encrypting traffic across a public",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 651.7021484375,
+    "text": "network. ​",
+    "yellow": true
+  },
+  {
+    "page": 25,
+    "y": 667.1455078125,
+    "text": "C. VPNs simplify the process of managing user access permissions within the network. ​",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 684.29296875,
+    "text": "D. Virtual private networks offer a more cost-effective alternative to traditional network",
+    "yellow": false
+  },
+  {
+    "page": 25,
+    "y": 699.736328125,
+    "text": "security solutions.",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 61.5615234375,
+    "text": "6. ​ Why is centralized logging and immediate log analysis crucial for network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 78.7109375,
+    "text": "A. By recording suspicious activity, network administrators can identify potential security",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 92.4462890625,
+    "text": "incidents and investigate them. ​",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 109.595703125,
+    "text": "B. They provide an audit trail for compliance with",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 123.3291015625,
+    "text": "7. ​ security regulations. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 138.7705078125,
+    "text": "C. Immediate log analysis enables real-time threat detection and response. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 155.921875,
+    "text": "D. Centralized logging simplifies the monitoring process by consolidating log data from",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 171.361328125,
+    "text": "multiple sources.",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 224.5400390625,
+    "text": "8. ​ What is the core principle behind the least-privilege principle in network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 239.9794921875,
+    "text": "A. It requires all users to have the same level of access permissions regardless of their roles. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 257.130859375,
+    "text": "B. The least-privilege principal grants users the minimum access rights necessary to perform",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 270.8642578125,
+    "text": "their job functions. ​",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 288.013671875,
+    "text": "C. This principle focuses on educating users about cybersecurity best practices to avoid social",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 301.7470703125,
+    "text": "engineering attacks. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 318.8984375,
+    "text": "D. The least-privilege principle prioritizes strong password management to prevent",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 334.33984375,
+    "text": "unauthorized access attempts.",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 348.0732421875,
+    "text": "9. ​ Why is maintaining a consistent time source important for network security? ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 363.5166015625,
+    "text": "A. A consistent time source simplifies the process of user authentication and authorization. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 380.666015625,
+    "text": "B. A consistent time source is essential for ensuring user productivity and efficient workflow",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 394.3994140625,
+    "text": "management. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 411.548828125,
+    "text": "C. Maintaining a consistent time source helps improve network performance and data",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 425.2822265625,
+    "text": "transmission speed. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 442.43359375,
+    "text": "D. It enables real-time log analysis and facilitates forensic investigations in case of security",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 457.875,
+    "text": "incidents.",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 511.0517578125,
+    "text": "10. ​ Which technologies directly protect Wi-Fi traffic? ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 526.4931640625,
+    "text": "A. Mac address filtering only. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 541.9345703125,
+    "text": "B. Increasing Wi-Fi network speed. ​",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 557.3759765625,
+    "text": "C. Encryption and MAC filtering. ​",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 574.52734375,
+    "text": "D. Hiding the network name(SSID).",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 627.7021484375,
+    "text": "11. ​ Which method is used to detect rogue access points?",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 656.853515625,
+    "text": "A. Rogue AP hunting.",
+    "yellow": true
+  },
+  {
+    "page": 26,
+    "y": 672.29296875,
+    "text": "B. Hiding the SSID.",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 687.736328125,
+    "text": "C. MAC address filtering.",
+    "yellow": false
+  },
+  {
+    "page": 26,
+    "y": 703.177734375,
+    "text": "D. Enhanced Open protocol.",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 61.5615234375,
+    "text": "12. ​ What is the EAP 4-way handshake used for in WPA2/WPA3 connections? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 77.0029296875,
+    "text": "A. To hide the network name (SSID) from public view. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 92.4462890625,
+    "text": "B. To establish a secure connection with encryption keys. ​",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 107.8876953125,
+    "text": "C. To detect unauthorized devices attempting to connect. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 125.037109375,
+    "text": "D. To simplify the connection process for guest users.",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 178.2138671875,
+    "text": "13. ​ Why is a single access point with a strong antenna less secure than multiple access points? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 195.361328125,
+    "text": "A. Why is a single access point with a strong antenna less secure than multiple access points?",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 209.0966796875,
+    "text": "B. It cannot handle the data transfer needs of many devices. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 224.5400390625,
+    "text": "C. Multiple access points require complex configurations. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 241.6875,
+    "text": "D. It creates a larger area vulnerable to interception.",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 294.8642578125,
+    "text": "14. ​ What can be done to improve security on top of increasing the number of access points? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 310.3056640625,
+    "text": "A. Restricting internet access hours for specific devices. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 325.7470703125,
+    "text": "B. Implementing a VPN client on devices for additional encryption. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 341.1904296875,
+    "text": "C. Disabling all unused network features on the access point. ​",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 358.33984375,
+    "text": "D. Regularly changing the Wi-Fi password every few days.",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 372.0732421875,
+    "text": "15. ​ What is an analogy of the Wi-Fi networks broadcast data? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 387.5166015625,
+    "text": "A. An Ethernet hub that transmits to all devices simultaneously. ​",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 402.9580078125,
+    "text": "B. A closed-circuit television system (CCTV). ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 418.3994140625,
+    "text": "C. An Ethernet switch with dedicated ports. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 435.548828125,
+    "text": "D. A point-to-point communication channel.",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 488.7255859375,
+    "text": "16. ​ In the context of Wi-Fi security, what is the ultimate goal? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 504.1669921875,
+    "text": "A. To completely eliminate the possibility of any attacks. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 519.6083984375,
+    "text": "B. To make successful attacks effortless for ethical hackers. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 535.0517578125,
+    "text": "C. To achieve a perfect balance between security and network performance. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 552.201171875,
+    "text": "D. To make attacks so difficult that the effort outweighs the potential benefit.",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 605.3759765625,
+    "text": "17. ​ How does Auto-Scaling address the issue of signal gaps (\"white spots\")? ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 620.8193359375,
+    "text": "A. By hiding the network name (SSID) from public view. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 636.2587890625,
+    "text": "B. By instructing neighboring access points to increase signal strength in weak areas. ​",
+    "yellow": true
+  },
+  {
+    "page": 27,
+    "y": 651.7021484375,
+    "text": "C. By automatically switching mobile devices to a cellular data connection. ​",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 668.853515625,
+    "text": "D. By reducing the overall power consumption of the Wi-Fi network.",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 722.0283203125,
+    "text": "18. ​ What is the main security risk associated with the increasing use of third-party scripts on",
+    "yellow": false
+  },
+  {
+    "page": 27,
+    "y": 737.4697265625,
+    "text": "websites? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 61.5615234375,
+    "text": "A. They can slow down the loading speed of web pages. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 77.0029296875,
+    "text": "B. They may introduce vulnerabilities that attackers can exploit. ​",
+    "yellow": true
+  },
+  {
+    "page": 28,
+    "y": 92.4462890625,
+    "text": "C. They require additional maintenance and updates from the enterprise. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 109.595703125,
+    "text": "D. They are not compatible with modern web browsers.",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 162.7705078125,
+    "text": "19. ​ What is the primary function of frameworks like OWASP and NIST Cybersecurity Framework? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 178.2138671875,
+    "text": "A. To provide real-time monitoring of client-side vulnerabilities. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 193.6533203125,
+    "text": "B. To develop and deploy software patches for known client-side vulnerabilities. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 209.0966796875,
+    "text": "C. To identify and rank the most common web application security flaws. ​",
+    "yellow": true
+  },
+  {
+    "page": 28,
+    "y": 226.248046875,
+    "text": "D. To enforce regulations and standards for mandatory client-side security measures.",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 279.4228515625,
+    "text": "20. ​ Which of the following is NOT recommended as a client-side attack prevention strategy? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 294.8642578125,
+    "text": "A. Storing sensitive website data in a dedicated and easily accessible meta field. ​",
+    "yellow": true
+  },
+  {
+    "page": 28,
+    "y": 310.3056640625,
+    "text": "B. Implementing Content Security Policies (CSPs) to control script behavior. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 325.7470703125,
+    "text": "C. Regularly updating software and applications on the client-side. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 342.8984375,
+    "text": "D. Splitting applications into smaller, more isolated components.",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 396.0732421875,
+    "text": "21. ​ What is the best way to summarize the relationship between client-side security and",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 411.5166015625,
+    "text": "server-side security? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 426.9580078125,
+    "text": "A. Effective web security requires a comprehensive approach that addresses both sides. ​",
+    "yellow": true
+  },
+  {
+    "page": 28,
+    "y": 442.3994140625,
+    "text": "B. Client-side security is a less important aspect compared to server-side security. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 457.8408203125,
+    "text": "C. Server-side security measures are sufficient to protect against all modern cyberattacks. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 474.990234375,
+    "text": "D. Client-side security is only necessary for websites that handle sensitive user data.",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 500.7255859375,
+    "text": "Н",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 528.1669921875,
+    "text": "22. ​ How can XSS attacks leverage user input fields on a website? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 543.6083984375,
+    "text": "A. By overloading the fields with excessive data, causing a server crash. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 559.0517578125,
+    "text": "B. By injecting malicious code that gets stored and displayed to other users. ​",
+    "yellow": true
+  },
+  {
+    "page": 28,
+    "y": 574.4931640625,
+    "text": "C. By tricking users into revealing their login credentials in the fields. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 591.642578125,
+    "text": "D. By exploiting vulnerabilities in the way the website processes user input.",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 644.8193359375,
+    "text": "23. ​ How do Web Application Firewalls (WAFs) enhance website security? ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 660.2587890625,
+    "text": "A. By identifying and blocking suspicious login attempts. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 675.7021484375,
+    "text": "B. By prompting users to confirm the legitimacy of online advertisements. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 691.1455078125,
+    "text": "C. By encrypting communication between the web server and user browsers. ​",
+    "yellow": false
+  },
+  {
+    "page": 28,
+    "y": 708.29296875,
+    "text": "D. By analyzing website traffic for known malware signatures.",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 61.5615234375,
+    "text": "24. ​ Why is it important for users to be aware of XSS and Malvertising threats? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 77.0029296875,
+    "text": "A. Because they can be targeted by these attacks even when using secure websites. ​",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 92.4462890625,
+    "text": "B. Because they need to be able to identify and report all suspicious advertisements. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 107.8876953125,
+    "text": "C. Because clicking on a single advertisement can lead to permanent data loss. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 125.037109375,
+    "text": "D. Because these attacks are always carried out by highly skilled hackers.",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 178.2138671875,
+    "text": "25. ​ What are the two main categories of information security threats that web applications are",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 193.6533203125,
+    "text": "vulnerable to? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 209.0966796875,
+    "text": "A. Denial-of-service attacks and data breaches. ​",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 224.5400390625,
+    "text": "B. System hacking and user authentication failures. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 239.9794921875,
+    "text": "C. Software bugs and compatibility issues with different browsers. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 257.130859375,
+    "text": "D. Network outages and power supply disruptions.",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 310.3056640625,
+    "text": "26. ​ Besides WAFs, what other security measures can be implemented to protect web",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 325.7470703125,
+    "text": "applications at different levels? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 341.1904296875,
+    "text": "A. Antivirus software and endpoint security solutions. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 356.6318359375,
+    "text": "B. Data unencryption and access control mechanisms. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 372.0732421875,
+    "text": "C. Intrusion detection systems and network segmentation strategies. ​",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 389.224609375,
+    "text": "D. Spam filters and web filtering tools for content management.",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 402.9580078125,
+    "text": "27. ​ What is the BEST way to protect yourself from mobile app attacks? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 418.3994140625,
+    "text": "A. Rely solely on the security features offered by app stores (Google Play, App Store). ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 433.8408203125,
+    "text": "B. Download and install apps only from trusted developers and official sources. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 450.990234375,
+    "text": "C. Regularly update your device's operating system and all installed apps with security",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 464.7255859375,
+    "text": "patches. ​",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 481.875,
+    "text": "D. Disable all security permissions for mobile apps to prevent unauthorized data access.",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 535.0517578125,
+    "text": "28. ​ Besides official app stores, how can malicious apps be installed on a mobile device? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 550.4931640625,
+    "text": "A. By enabling automatic updates for all apps downloaded from the internet. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 565.9345703125,
+    "text": "B. By clicking on suspicious links that claim to offer instant app functionality. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 581.3759765625,
+    "text": "C. Through physical connection using a USB cable (for Android only). ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 598.52734375,
+    "text": "D. All the above.",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 651.7021484375,
+    "text": "29. ​ How can a Man-in-the-Middle (MitM) attack exploit vulnerabilities in mobile app",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 667.1455078125,
+    "text": "communication? ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 682.5849609375,
+    "text": "A. By bypassing two-factor authentication challenges sent via SMS. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 698.0283203125,
+    "text": "B. By tricking the user into installing a fake security certificate on their device. ​",
+    "yellow": true
+  },
+  {
+    "page": 29,
+    "y": 713.4697265625,
+    "text": "C. By overloading the network with traffic, causing a denial-of-service attack. ​",
+    "yellow": false
+  },
+  {
+    "page": 29,
+    "y": 730.619140625,
+    "text": "D. By forcing the user to download a malicious app update from an unknown source.",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 89.0029296875,
+    "text": "30. ​ How can timely updates for the operating system and mobile applications help mitigate",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 104.4462890625,
+    "text": "remote attacks? ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 119.8876953125,
+    "text": "A. Updates remove unnecessary features and functionalities, making the app less vulnerable. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 135.3291015625,
+    "text": "B. Updates typically include new customization options and themes for the user interface. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 150.7724609375,
+    "text": "C. Updates patch known vulnerabilities that attackers might try to exploit. ​",
+    "yellow": true
+  },
+  {
+    "page": 30,
+    "y": 167.919921875,
+    "text": "D. Updates automatically block all incoming links from untrusted sources.y",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 221.0966796875,
+    "text": "31. ​ How do mobile application server vulnerabilities differ from those found in web",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 236.5400390625,
+    "text": "applications? ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 251.9814453125,
+    "text": "A. Mobile app servers are simpler and often have more critical vulnerabilities. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 267.4228515625,
+    "text": "B. Mobile app servers are more secure because they don't use HTML or JavaScript. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 282.8642578125,
+    "text": "C. Mobile app servers are less susceptible to business logic bugs compared to web apps. ​",
+    "yellow": true
+  },
+  {
+    "page": 30,
+    "y": 300.013671875,
+    "text": "D. There is no significant difference in the types of vulnerabilities found in both.",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 353.1904296875,
+    "text": "32. ​ Penetration testers act like what during a test? ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 368.6337890625,
+    "text": "A. Clueless beginners who are easily fooled by basic security measures. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 384.0751953125,
+    "text": "B. Malicious hackers who aim to cause permanent damage to the system. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 399.5146484375,
+    "text": "C. Real hackers, exploiting vulnerabilities to gain unauthorized access. ​",
+    "yellow": true
+  },
+  {
+    "page": 30,
+    "y": 416.666015625,
+    "text": "D. System administrators who follow a predefined set of testing procedures.",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 469.8408203125,
+    "text": "33. ​ What are some potential consequences of a penetration test? ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 485.2841796875,
+    "text": "A. Introducing new vulnerabilities into the system during the testing process. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 500.7275390625,
+    "text": "B. Identifying and patching security weaknesses before a real attack occurs. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 516.1650390625,
+    "text": "C. Permanently damaging system components and causing data loss. ​ ​",
+    "yellow": true
+  },
+  {
+    "page": 30,
+    "y": 533.31640625,
+    "text": "D. Requiring all users to change their passwords after the test is complete.",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 586.4931640625,
+    "text": "34. ​ Which of the following is NOT a limitation of vulnerability scanners? ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 601.9345703125,
+    "text": "A. They can identify and patch all security holes in a system automatically. ​",
+    "yellow": true
+  },
+  {
+    "page": 30,
+    "y": 617.3779296875,
+    "text": "B. They may miss complex vulnerabilities that require manual testing to uncover. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 634.525390625,
+    "text": "C. They rely on databases of known vulnerabilities, which may not include newly discovered",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 648.2587890625,
+    "text": "ones. ​",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 665.41015625,
+    "text": "D. They can be time-consuming to run and require significant technical expertise to interpret",
+    "yellow": false
+  },
+  {
+    "page": 30,
+    "y": 680.853515625,
+    "text": "the results.",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 61.5595703125,
+    "text": "35. ​ What is an advantage of penetration testing with a white-box approach? ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 77.0029296875,
+    "text": "A. It is less time-consuming for testers to conduct the assessment. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 94.154296875,
+    "text": "B. It is more realistic as testers have limited knowledge about the system, mimicking a real",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 107.88768768310547,
+    "text": "hacker. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 125.037109375,
+    "text": "C. It allows for a more comprehensive penetration test due to full access to system",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 138.7724609375,
+    "text": "information. ​",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 155.91993713378906,
+    "text": "D. It is a better approach for social engineering assessments that target human behavior.",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 209.0966796875,
+    "text": "36. ​ What are some advantages of using automated penetration testing tools? ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 224.5400390625,
+    "text": "A. They require less technical expertise to operate and provide faster results. ​",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 241.689453125,
+    "text": "B. They are more effective at identifying complex vulnerabilities that manual testing might",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 255.4228515625,
+    "text": "miss. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 270.8642578125,
+    "text": "C. They can replace the need for manual penetration testing altogether. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 288.013671875,
+    "text": "D. They are better suited for social engineering assessments and human error evaluation.",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 341.1904296875,
+    "text": "37. ​ Penetration testing can be categorized into different types. Which type focuses on the",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 356.6337890625,
+    "text": "applications installed on the client side? ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 372.0751953125,
+    "text": "A. Web Application Penetration Testing ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 387.5146484375,
+    "text": "B. Client-Side Penetration Testing ​",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 402.9580078125,
+    "text": "C. Network Service Penetration Testing ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 420.107421875,
+    "text": "D. Remote Connection Penetration Testing",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 500.7275390625,
+    "text": "38. ​ What is the purpose of vulnerability scanning tools used in penetration testing? ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 516.1650390625,
+    "text": "A. To create social engineering attacks to trick employees. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 531.6083984375,
+    "text": "B. To identify weaknesses and potential entry points for attackers. ​",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 547.0517578125,
+    "text": "C. To document the testing process and recommend improvements. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 564.201171875,
+    "text": "D. To replace the need for manual penetration testing altogether.",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 617.3779296875,
+    "text": "39. ​ What is an advantage of a white-box penetration testing approach? ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 632.8173828125,
+    "text": "A. It is less time-consuming for testers to conduct the assessment. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 648.2587890625,
+    "text": "B. It is more realistic as testers have limited knowledge. ​",
+    "yellow": false
+  },
+  {
+    "page": 31,
+    "y": 665.41015625,
+    "text": "C. It allows for a more comprehensive penetration test due to full access to system",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 679.1455078125,
+    "text": "information. ​",
+    "yellow": true
+  },
+  {
+    "page": 31,
+    "y": 696.294921875,
+    "text": "D. It is a better approach for social engineering assessments.",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 61.5595703125,
+    "text": "40. ​ What is the first stage of manual penetration testing? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 77.0029296875,
+    "text": "A. Penetration testing planning (including gathering requirements and defining scope). ​",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 92.4462890625,
+    "text": "B. Vulnerability exploitation. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 107.88768768310547,
+    "text": "C. Automatic vulnerability scanning. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 125.037109375,
+    "text": "D. Reporting the testing results.",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 178.2119140625,
+    "text": "41. ​ What are some factors used in multi-factor authentication? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 193.6533203125,
+    "text": "A. Usernames and passwords only. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 209.0966796875,
+    "text": "B. Knowledge (password), possession (token), inherence (fingerprint). ​",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 224.5400390625,
+    "text": "C. Encryption keys, digital certificates, network protocols. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 241.689453125,
+    "text": "D. User roles, access groups, permission levels (related to authorization).",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 294.8642578125,
+    "text": "42. ​ What is the relationship between access control and authorization? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 310.3056640625,
+    "text": "A. Access control is a type of authorization used for web applications. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 325.7470703125,
+    "text": "B. Authorization is a specific function within access control management. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 341.1904296875,
+    "text": "C. They are separate security concepts with no overlap. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 358.341796875,
+    "text": "D. Access control implements authorization by enforcing user permissions.",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 411.5146484375,
+    "text": "43. ​ What is an example of a violation of horizontal access control? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 426.9580078125,
+    "text": "A. A user being unable to access their own account due to forgotten credentials. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 442.3994140625,
+    "text": "B. An administrator having access to view and modify all user accounts. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 457.8408203125,
+    "text": "C. A user gaining unauthorized access to another user's account with similar privileges. ​",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 474.9921875,
+    "text": "D. The system preventing a user from completing a legitimate action due to overly strict",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 490.435546875,
+    "text": "rules.",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 543.6083984375,
+    "text": "44. ​ What is the main purpose of risk analysis in the context of risk management? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 559.0517578125,
+    "text": "A. To define the security controls that need to be implemented. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 574.4931640625,
+    "text": "B. To characterize the potential severity and likelihood of security risks. ​",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 589.9345703125,
+    "text": "C. To identify all possible vulnerabilities within an organization's systems. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 607.0859375,
+    "text": "D. To assign blame and responsibility for security incidents that occur.",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 660.2587890625,
+    "text": "45. ​ What is the primary function of preventive controls? ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 675.7021484375,
+    "text": "A. To identify and investigate security incidents after they occur. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 691.1455078125,
+    "text": "B. To collect evidence for forensic analysis and legal proceedings. ​",
+    "yellow": false
+  },
+  {
+    "page": 32,
+    "y": 706.5869140625,
+    "text": "C. To prevent security incidents from happening in the first place. ​",
+    "yellow": true
+  },
+  {
+    "page": 32,
+    "y": 723.736328125,
+    "text": "D. To assess the damage caused by a security incident and implement corrective actions.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 89.0029296875,
+    "text": "46. ​ What is the main challenge in reducing data security risks? ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 104.4462890625,
+    "text": "A. The constant evolution of new cyber threats and attack methods. ​",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 119.8876953125,
+    "text": "B. The complexity of user training programs on information security best practices. ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 135.3291015625,
+    "text": "C. The high cost of implementing and maintaining security solutions. ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 152.48046875,
+    "text": "D. The lack of qualified IT security professionals in the job market.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 205.6533203125,
+    "text": "47. ​ What is the ultimate goal of implementing security measures to reduce data security risks? ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 221.0966796875,
+    "text": "A. To completely eliminate the possibility of any security incidents from occurring. ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 236.5400390625,
+    "text": "B. To minimize the potential damage and impact of security incidents on the organizations. ​",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 251.9814453125,
+    "text": "C. To outsource data security management to third-party vendors. ​",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 269.130859375,
+    "text": "D. To deter potential attackers from targeting the system.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 312.013671875,
+    "text": "47. How do detective controls differ from forensic controls?",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 327.455078125,
+    "text": "A. Detective controls focus on identifying suspicious activity, while forensic controls focus on",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 342.8984375,
+    "text": "collecting evidence.",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 358.341796875,
+    "text": "B. Detective controls are more expensive to implement than forensic controls.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 373.783203125,
+    "text": "C. Detective controls are automated, while forensic controls require manual investigation.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 389.22265625,
+    "text": "D. Detective controls are used to prevent incidents, while forensic controls are used to",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 404.666015625,
+    "text": "respond to incidents.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 435.548828125,
+    "text": "48. What is the importance of audit controls?",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 450.9921875,
+    "text": "A. They are the most essential type of control and should be prioritized.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 466.435546875,
+    "text": "B. They are only necessary for organizations in compliance-driven industries.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 481.873046875,
+    "text": "C. They can be a valuable tool for identifying hidden security vulnerabilities.",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 497.31640625,
+    "text": "D. They should be used sparingly to avoid overwhelming security analysts.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 574.525390625,
+    "text": "49. How can security controls help reduce the probability of a security risk?",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 589.966796875,
+    "text": "A. By masking or hiding vulnerabilities from potential attackers.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 605.41015625,
+    "text": "B. By making it more difficult for attackers to exploit vulnerabilities.",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 620.853515625,
+    "text": "C. By providing financial compensation for losses incurred due to the risk.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 636.294921875,
+    "text": "D. By identifying and reporting security incidents after they occur.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 667.177734375,
+    "text": "50. What information does the client need to provide when implementing role-based",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 682.619140625,
+    "text": "authorization?",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 698.060546875,
+    "text": "A. A list of all available resources within the application.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 713.50390625,
+    "text": "B. The user's password and login credentials.",
+    "yellow": false
+  },
+  {
+    "page": 33,
+    "y": 728.947265625,
+    "text": "C. The user's ID, additional attributes, and assigned roles.",
+    "yellow": true
+  },
+  {
+    "page": 33,
+    "y": 744.388671875,
+    "text": "D. The specific permissions required for each user accessing the application.",
+    "yellow": false
+  }
+]

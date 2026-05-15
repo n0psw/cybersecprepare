@@ -1,0 +1,858 @@
+[
+  {
+    "page": 2,
+    "text": ") Availability, Integrity, Confidentiality"
+  },
+  {
+    "page": 2,
+    "text": "It transforms data into unreadable format."
+  },
+  {
+    "page": 2,
+    "text": "Data is accurate and unchanged."
+  },
+  {
+    "page": 2,
+    "text": ") It keeps systems operational when needed."
+  },
+  {
+    "page": 2,
+    "text": "Information security focuses on data, while cybersecurity deals with networks."
+  },
+  {
+    "page": 2,
+    "text": ") Firewalls"
+  },
+  {
+    "page": 2,
+    "text": "Protect data from unauthorized access."
+  },
+  {
+    "page": 2,
+    "text": "A document outlining security rules."
+  },
+  {
+    "page": 3,
+    "text": "Applying access control to critical resources."
+  },
+  {
+    "page": 3,
+    "text": "Limits the spread of cyberattacks."
+  },
+  {
+    "page": 3,
+    "text": "Prevention, Detection, Response"
+  },
+  {
+    "page": 3,
+    "text": "To identify potential security gaps."
+  },
+  {
+    "page": 3,
+    "text": "Detect and alert on suspicious activities."
+  },
+  {
+    "page": 3,
+    "text": "Prevents unauthorized access."
+  },
+  {
+    "page": 4,
+    "text": "Unauthorized data collection by competitors."
+  },
+  {
+    "page": 4,
+    "text": "Providing employee training."
+  },
+  {
+    "page": 4,
+    "text": "Trojans disguise themselves as legitimate software."
+  },
+  {
+    "page": 4,
+    "text": "DDoS attack."
+  },
+  {
+    "page": 4,
+    "text": "A network of malware-infected devices."
+  },
+  {
+    "page": 4,
+    "text": "Flood the system with traffic."
+  },
+  {
+    "page": 4,
+    "text": "A DDoS attack that sends echo requests."
+  },
+  {
+    "page": 5,
+    "text": ") They exhaust server resources."
+  },
+  {
+    "page": 5,
+    "text": "SYN cookies."
+  },
+  {
+    "page": 5,
+    "text": "Web applications."
+  },
+  {
+    "page": 5,
+    "text": "A slow-rate DDoS attack."
+  },
+  {
+    "page": 5,
+    "text": "Reflection-based attacks using Wordpress."
+  },
+  {
+    "page": 5,
+    "text": "A flood of DNS requests."
+  },
+  {
+    "page": 6,
+    "text": "Improved encryption and security."
+  },
+  {
+    "page": 6,
+    "text": "WPA3."
+  },
+  {
+    "page": 6,
+    "text": "Restricts access based on device MAC addresses."
+  },
+  {
+    "page": 6,
+    "text": ") Prevent unauthorized data loss."
+  },
+  {
+    "page": 6,
+    "text": "●​\na) Unauthorized data access."
+  },
+  {
+    "page": 6,
+    "text": "Protect data from unauthorized access."
+  },
+  {
+    "page": 7,
+    "text": "Using traffic logs."
+  },
+  {
+    "page": 7,
+    "text": "Identify potential security weaknesses."
+  },
+  {
+    "page": 7,
+    "text": "Restore systems and mitigate damage."
+  },
+  {
+    "page": 7,
+    "text": "Data theft."
+  },
+  {
+    "page": 7,
+    "text": "Protect against data loss."
+  },
+  {
+    "page": 7,
+    "text": "Conduct a forensic analysis."
+  },
+  {
+    "page": 8,
+    "text": "Block unauthorized access."
+  },
+  {
+    "page": 8,
+    "text": ") To disrupt services and damage reputation."
+  },
+  {
+    "page": 8,
+    "text": "Abnormal port usage."
+  },
+  {
+    "page": 8,
+    "text": "To identify potential security gaps."
+  },
+  {
+    "page": 8,
+    "text": "Limit access based on job roles."
+  },
+  {
+    "page": 8,
+    "text": "Providing employee training."
+  },
+  {
+    "page": 9,
+    "text": ") Online retailers and gaming companies."
+  },
+  {
+    "page": 9,
+    "text": "Enable access to encrypted data"
+  },
+  {
+    "page": 9,
+    "text": "o​ b) UDP"
+  },
+  {
+    "page": 9,
+    "text": "An attack on encrypted traffic"
+  },
+  {
+    "page": 9,
+    "text": ") SQL injection"
+  },
+  {
+    "page": 9,
+    "text": "Require multiple forms of verification"
+  },
+  {
+    "page": 10,
+    "text": ") Enhanced encryption"
+  },
+  {
+    "page": 10,
+    "text": "Identify potential security weaknesses"
+  },
+  {
+    "page": 10,
+    "text": ") Wireshark"
+  },
+  {
+    "page": 10,
+    "text": "Role-based access control (RBAC)"
+  },
+  {
+    "page": 10,
+    "text": "Stronger encryption"
+  },
+  {
+    "page": 10,
+    "text": "Unauthorized actions"
+  },
+  {
+    "page": 11,
+    "text": "Tricking users into giving personal information"
+  },
+  {
+    "page": 11,
+    "text": "Ensure systems are accessible when needed"
+  },
+  {
+    "page": 11,
+    "text": "Prevent unauthorized data loss"
+  },
+  {
+    "page": 11,
+    "text": "Limit the spread of cyberattacks ,"
+  },
+  {
+    "page": 11,
+    "text": "Restore systems and mitigate damage"
+  },
+  {
+    "page": 11,
+    "text": "An attack that exhausts server resources"
+  },
+  {
+    "page": 12,
+    "text": "Investigating how a network was compromised"
+  },
+  {
+    "page": 12,
+    "text": "Restricts access based on device MAC addresses"
+  },
+  {
+    "page": 12,
+    "text": "It prevents unauthorized access"
+  },
+  {
+    "page": 12,
+    "text": ") A slow-rate DDoS attack"
+  },
+  {
+    "page": 12,
+    "text": "Mitigate SYN flood attacks"
+  },
+  {
+    "page": 13,
+    "text": "Limit access to authorized users"
+  },
+  {
+    "page": 13,
+    "text": "Protect Wi-Fi networks"
+  },
+  {
+    "page": 13,
+    "text": "Input validation and sanitization"
+  },
+  {
+    "page": 13,
+    "text": "A DDoS attack using echo requests"
+  },
+  {
+    "page": 13,
+    "text": "A DDoS attack targeting DNS servers"
+  },
+  {
+    "page": 13,
+    "text": "HTTP flood"
+  },
+  {
+    "page": 14,
+    "text": "Assess compliance with security policies"
+  },
+  {
+    "page": 14,
+    "text": "Allows or blocks devices based on MAC addresses"
+  },
+  {
+    "page": 14,
+    "text": "A network of malware-infected devices"
+  },
+  {
+    "page": 14,
+    "text": ") Exhaust server resources"
+  },
+  {
+    "page": 14,
+    "text": ") Blocks unauthorized access"
+  },
+  {
+    "page": 14,
+    "text": "WPA3 offers stronger encryption"
+  },
+  {
+    "page": 15,
+    "text": "Prevent unauthorized data loss"
+  },
+  {
+    "page": 15,
+    "text": "Financial institutions"
+  },
+  {
+    "page": 15,
+    "text": "Encrypt web traffic"
+  },
+  {
+    "page": 15,
+    "text": "Protect data from unauthorized access"
+  },
+  {
+    "page": 15,
+    "text": "Stealing confidential data"
+  },
+  {
+    "page": 15,
+    "text": "Reconstruct events from a security breach"
+  },
+  {
+    "page": 15,
+    "text": "Limits access based on user roles"
+  },
+  {
+    "page": 16,
+    "text": "Identify the incident"
+  },
+  {
+    "page": 16,
+    "text": "Mitigate SYN flood attacks"
+  },
+  {
+    "page": 16,
+    "text": "Overload the target with amplified traffic"
+  },
+  {
+    "page": 16,
+    "text": "They often lack strong security protocols"
+  },
+  {
+    "page": 16,
+    "text": "Analyzing network traffic logs"
+  },
+  {
+    "page": 16,
+    "text": "Wireless Protected Access"
+  },
+  {
+    "page": 17,
+    "text": "Introduces stronger encryption and protects against weak passwords"
+  },
+  {
+    "page": 17,
+    "text": "Allow or block devices based on their MAC addresses"
+  },
+  {
+    "page": 17,
+    "text": "B. Effective network administration ensures the proper functioning of information systems within an"
+  },
+  {
+    "page": 17,
+    "text": "organization."
+  },
+  {
+    "page": 17,
+    "text": "C. Network management platforms, management applications from hardware manufacturers, and"
+  },
+  {
+    "page": 17,
+    "text": "third-party software for specific tasks."
+  },
+  {
+    "page": 17,
+    "text": "A. NMPS provide a centralized platform for managing and automating various network"
+  },
+  {
+    "page": 17,
+    "text": "administration tasks."
+  },
+  {
+    "page": 18,
+    "text": "B. It reduces the number of public IP addresses needed, making it harder for attackers to identify"
+  },
+  {
+    "page": 18,
+    "text": "specific targets."
+  },
+  {
+    "page": 18,
+    "text": "B. It continuously monitors network activity for suspicious behavior and potential intrusions."
+  },
+  {
+    "page": 18,
+    "text": "D. It offers a more comprehensive approach by restricting access only to pre-approved websites."
+  },
+  {
+    "page": 18,
+    "text": "A. It allows for centralized control and monitoring of outgoing traffic to identify potential security"
+  },
+  {
+    "page": 18,
+    "text": "risks"
+  },
+  {
+    "page": 18,
+    "text": "B. By dividing the network into functional units, it limits the potential damage caused by a security"
+  },
+  {
+    "page": 18,
+    "text": "breach in one segment."
+  },
+  {
+    "page": 19,
+    "text": "A. To make attacks less profitable for attackers and to completely block any unauthorized access."
+  },
+  {
+    "page": 19,
+    "text": "C. To protect data from unauthorized access and eavesdropping."
+  },
+  {
+    "page": 19,
+    "text": "B. Internet Engineering Task Force RFC 8110."
+  },
+  {
+    "page": 19,
+    "text": "B. Increasing the number of access points."
+  },
+  {
+    "page": 19,
+    "text": "B. It requires attackers to be closer to the network."
+  },
+  {
+    "page": 19,
+    "text": "A. It prioritizes the 5 GHz band for faster data transfer speeds."
+  },
+  {
+    "page": 19,
+    "text": "C. It creates blind spots within buildings and extends beyond the desired area."
+  },
+  {
+    "page": 20,
+    "text": "B. To optimize signal strength and coverage by adjusting access point power."
+  },
+  {
+    "page": 20,
+    "text": "A. Enterprises have less control over user devices compared to their own servers."
+  },
+  {
+    "page": 20,
+    "text": "D. Personally identifiable information (PII)"
+  },
+  {
+    "page": 20,
+    "text": "C. Storing sensitive website data in a dedicated and easily accessible meta field."
+  },
+  {
+    "page": 20,
+    "text": "B. To ensure the proper functionality and behavior of website features."
+  },
+  {
+    "page": 20,
+    "text": "A. Injecting malicious code into a trusted website."
+  },
+  {
+    "page": 20,
+    "text": "C. They both involve injecting malicious code into legitimate websites."
+  },
+  {
+    "page": 20,
+    "text": "B. Combining server-side security measures with user awareness training."
+  },
+  {
+    "page": 21,
+    "text": "B. They often store sensitive customer data that attackers can exploit."
+  },
+  {
+    "page": 21,
+    "text": "C. To detect and block attacks targeting vulnerabilities in the application."
+  },
+  {
+    "page": 21,
+    "text": "A. They may be used to intercept data communication between your device and the internet."
+  },
+  {
+    "page": 21,
+    "text": "C. Rarely from official app stores like Google Play or App Store, but also possible."
+  },
+  {
+    "page": 21,
+    "text": "B. To steal login credentials and other sensitive data transmitted between the app and server."
+  },
+  {
+    "page": 21,
+    "text": "C. By exploiting vulnerabilities in the code that handles deeplink processing within the app."
+  },
+  {
+    "page": 21,
+    "text": "B. Implementing a security development lifecycle (SDL.) with regular security testing."
+  },
+  {
+    "page": 22,
+    "text": "B. To simulate real-world attacks and expose weaknesses in a system's defenses."
+  },
+  {
+    "page": 22,
+    "text": "A. Penetration testers have permission to conduct the test, while hackers don't."
+  },
+  {
+    "page": 22,
+    "text": "A. By comparing the system's configuration to a database of best security practices."
+  },
+  {
+    "page": 22,
+    "text": "B. It may miss some vulnerabilities due to limited information and time constraints."
+  },
+  {
+    "page": 22,
+    "text": "A. To document the testing methods used and provide recommendations for improvement."
+  },
+  {
+    "page": 22,
+    "text": "A. They may not be able to detect newly discovered vulnerabilities not yet included in their"
+  },
+  {
+    "page": 22,
+    "text": "databases."
+  },
+  {
+    "page": 22,
+    "text": "B. Penetration testing exploits vulnerabilities, while vulnerability assessment identifies them."
+  },
+  {
+    "page": 23,
+    "text": "B. It may miss vulnerabilities due to limited information and time constraints."
+  },
+  {
+    "page": 23,
+    "text": "C. To simulate how attackers might use social manipulation to gain access to a system."
+  },
+  {
+    "page": 23,
+    "text": "D. To provide an additional layer of security by requiring multiple verification factors."
+  },
+  {
+    "page": 23,
+    "text": "C. The specific functions and data a user can access within the application."
+  },
+  {
+    "page": 23,
+    "text": "A. To grant access to specific resources based on individual user rights."
+  },
+  {
+    "page": 23,
+    "text": "B. Eliminate, reduce, share, accept."
+  },
+  {
+    "page": 23,
+    "text": "A. Preventive, detective, corrective, and audit controls."
+  },
+  {
+    "page": 24,
+    "text": "C. To make data unreadable in case of interception during transmission or theft."
+  },
+  {
+    "page": 24,
+    "text": "B. The need for prompt action to minimize potential damage from unauthorized access."
+  },
+  {
+    "page": 24,
+    "text": "B. To prevent security incidents from happening in the first place."
+  },
+  {
+    "page": 24,
+    "text": "D. They are often seen as less important than other security controls."
+  },
+  {
+    "page": 24,
+    "text": "C. It reduces the likelihood or impact of the risk on the organization."
+  },
+  {
+    "page": 24,
+    "text": "A. It simplifies user management by granting access based on pre-defined roles"
+  },
+  {
+    "page": 25,
+    "text": "D. The three-tier scheme distributes management responsibilities across different network"
+  },
+  {
+    "page": 25,
+    "text": "nodes for improved efficiency."
+  },
+  {
+    "page": 25,
+    "text": "C. With the rise of corporate networks, network administration became an integrated part of"
+  },
+  {
+    "page": 25,
+    "text": "overall systems management."
+  },
+  {
+    "page": 25,
+    "text": "D. Modern network management emphasizes a holistic approach, focusing on business"
+  },
+  {
+    "page": 25,
+    "text": "processes rather than individual network components."
+  },
+  {
+    "page": 25,
+    "text": "C. Firewalls help protect against external attacks by filtering incoming and outgoing traffic"
+  },
+  {
+    "page": 25,
+    "text": "based on predefined rules."
+  },
+  {
+    "page": 25,
+    "text": "B. They provide a secure tunnel for data transmission by encrypting traffic across a public"
+  },
+  {
+    "page": 25,
+    "text": "network."
+  },
+  {
+    "page": 26,
+    "text": "A. By recording suspicious activity, network administrators can identify potential security"
+  },
+  {
+    "page": 26,
+    "text": "incidents and investigate them."
+  },
+  {
+    "page": 26,
+    "text": "B. The least-privilege principal grants users the minimum access rights necessary to perform"
+  },
+  {
+    "page": 26,
+    "text": "their job functions."
+  },
+  {
+    "page": 26,
+    "text": "D. It enables real-time log analysis and facilitates forensic investigations in case of security"
+  },
+  {
+    "page": 26,
+    "text": "incidents."
+  },
+  {
+    "page": 26,
+    "text": "C. Encryption and MAC filtering."
+  },
+  {
+    "page": 26,
+    "text": "A. Rogue AP hunting."
+  },
+  {
+    "page": 27,
+    "text": "B. To establish a secure connection with encryption keys."
+  },
+  {
+    "page": 27,
+    "text": "D. It creates a larger area vulnerable to interception"
+  },
+  {
+    "page": 27,
+    "text": "C. Disabling all unused network features on the access point."
+  },
+  {
+    "page": 27,
+    "text": "A. An Ethernet hub that transmits to all devices simultaneously."
+  },
+  {
+    "page": 27,
+    "text": "D. To make attacks so difficult that the effort outweighs the potential benefit."
+  },
+  {
+    "page": 27,
+    "text": "B. By instructing neighboring access points to increase signal strength in weak areas."
+  },
+  {
+    "page": 28,
+    "text": "B. They may introduce vulnerabilities that attackers can exploit."
+  },
+  {
+    "page": 28,
+    "text": "C. To identify and rank the most common web application security flaws."
+  },
+  {
+    "page": 28,
+    "text": "A. Storing sensitive website data in a dedicated and easily accessible meta field."
+  },
+  {
+    "page": 28,
+    "text": "A. Effective web security requires a comprehensive approach that addresses both sides."
+  },
+  {
+    "page": 28,
+    "text": "B. By injecting malicious code that gets stored and displayed to other users."
+  },
+  {
+    "page": 28,
+    "text": "D. By analyzing website traffic for known malware signatures."
+  },
+  {
+    "page": 29,
+    "text": "A. Because they can be targeted by these attacks even when using secure websites."
+  },
+  {
+    "page": 29,
+    "text": "A. Denial-of-service attacks and data breaches."
+  },
+  {
+    "page": 29,
+    "text": "C. Intrusion detection systems and network segmentation strategies."
+  },
+  {
+    "page": 29,
+    "text": "C. Regularly update your device's operating system and all installed apps with security"
+  },
+  {
+    "page": 29,
+    "text": "patches."
+  },
+  {
+    "page": 29,
+    "text": "D. All the above."
+  },
+  {
+    "page": 29,
+    "text": "B. By tricking the user into installing a fake security certificate on their device."
+  },
+  {
+    "page": 30,
+    "text": "C. Updates patch known vulnerabilities that attackers might try to exploit."
+  },
+  {
+    "page": 30,
+    "text": "C. Mobile app servers are less susceptible to business logic bugs compared to web apps."
+  },
+  {
+    "page": 30,
+    "text": "C. Real hackers, exploiting vulnerabilities to gain unauthorized access."
+  },
+  {
+    "page": 30,
+    "text": "C. Permanently damaging system components and causing data loss.​"
+  },
+  {
+    "page": 30,
+    "text": "A. They can identify and patch all security holes in a system automatically."
+  },
+  {
+    "page": 31,
+    "text": "C. It allows for a more comprehensive penetration test due to full access to system"
+  },
+  {
+    "page": 31,
+    "text": "information."
+  },
+  {
+    "page": 31,
+    "text": "A. They require less technical expertise to operate and provide faster results."
+  },
+  {
+    "page": 31,
+    "text": "B. Client-Side Penetration Testing"
+  },
+  {
+    "page": 31,
+    "text": "B. To identify weaknesses and potential entry points for attackers."
+  },
+  {
+    "page": 31,
+    "text": "C. It allows for a more comprehensive penetration test due to full access to system"
+  },
+  {
+    "page": 31,
+    "text": "information."
+  },
+  {
+    "page": 32,
+    "text": "A. Penetration testing planning (including gathering requirements and defining scope)."
+  },
+  {
+    "page": 32,
+    "text": "B. Knowledge (password), possession (token), inherence (fingerprint)."
+  },
+  {
+    "page": 32,
+    "text": "D. Access control implements authorization by enforcing user permissions."
+  },
+  {
+    "page": 32,
+    "text": "C. A user gaining unauthorized access to another user's account with similar privileges."
+  },
+  {
+    "page": 32,
+    "text": "B. To characterize the potential severity and likelihood of security risks."
+  },
+  {
+    "page": 32,
+    "text": "C. To prevent security incidents from happening in the first place."
+  },
+  {
+    "page": 33,
+    "text": "A. The constant evolution of new cyber threats and attack methods."
+  },
+  {
+    "page": 33,
+    "text": "B. To minimize the potential damage and impact of security incidents on the organizations."
+  },
+  {
+    "page": 33,
+    "text": "A. Detective controls focus on identifying suspicious activity, while forensic controls focus on"
+  },
+  {
+    "page": 33,
+    "text": "collecting evidence."
+  },
+  {
+    "page": 33,
+    "text": "C. They can be a valuable tool for identifying hidden security vulnerabilities."
+  },
+  {
+    "page": 33,
+    "text": "B. By making it more difficult for attackers to exploit vulnerabilities."
+  },
+  {
+    "page": 33,
+    "text": "C. The user's ID, additional attributes, and assigned roles."
+  }
+]
