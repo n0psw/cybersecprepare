@@ -304,10 +304,6 @@ function selectOption(btn, selectedIdx, correctIdx){
   fb.style.display = 'block';
   $('liveScore').textContent = score;
   $('nextBtn').style.display = 'inline-flex';
-
-  setTimeout(function(){
-    if(answered) nextQuestion();
-  }, 2000);
 }
 
 function nextQuestion(){
